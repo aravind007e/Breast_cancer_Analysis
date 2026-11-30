@@ -1,0 +1,162 @@
+{
+  "stage": "Wiener Filtering & CLAHE Preprocessing Verification",
+  "parameters": {
+    "wiener_filter": {
+      "method": "2D Local Statistical Adaptive Wiener Filter",
+      "window_size": [
+        5,
+        5
+      ],
+      "noise_variance": "auto-estimated from local variance mean",
+      "formula": "f_hat(x, y) = mu(x, y) + max(0, (sigma^2 - nu^2) / sigma^2) * (g(x, y) - mu(x, y))"
+    },
+    "clahe_enhancement": {
+      "clip_limit": 2.5,
+      "tile_grid_size": [
+        8,
+        8
+      ],
+      "color_space": "Grayscale uint8 -> float32"
+    },
+    "normalization": {
+      "percentile_clipping": [
+        0.5,
+        99.5
+      ],
+      "target_range": [
+        0.0,
+        1.0
+      ],
+      "output_dtype": "float32"
+    }
+  },
+  "case_studies": [
+    {
+      "case_id": "MASS_P_00001_LEFT_CC_ab1",
+      "abnormality_type": "MASS",
+      "pathology": "MALIGNANT",
+      "label": 1,
+      "original_dimensions": [
+        3024,
+        4808
+      ],
+      "processed_dimensions": [
+        512,
+        512
+      ],
+      "figure_path": "C:\\Users\\sys\\OneDrive\\Desktop\\AI_CANCER_DETECTION\\results\\preprocessing\\mass_malignant_preprocessing_comparison.png",
+      "metrics": {
+        "lesion_roi_psnr_db": 39.62599236991748,
+        "lesion_roi_ssim": 0.9370046639568591,
+        "raw_background_noise_std": 0.21090665459632874,
+        "wiener_background_noise_std": 0.21012024581432343,
+        "noise_reduction_percentage": 0.37287052237561163,
+        "raw_lesion_contrast": 0.10294487954315534,
+        "enhanced_lesion_contrast": 0.08306132694121987,
+        "contrast_gain": -0.019883552601935472,
+        "raw_lesion_gradient_energy": 0.09716376634037797,
+        "enhanced_lesion_gradient_energy": 0.16002472962842715
+      }
+    },
+    {
+      "case_id": "MASS_P_00004_LEFT_CC_ab1",
+      "abnormality_type": "MASS",
+      "pathology": "BENIGN",
+      "label": 0,
+      "original_dimensions": [
+        2986,
+        5491
+      ],
+      "processed_dimensions": [
+        512,
+        512
+      ],
+      "figure_path": "C:\\Users\\sys\\OneDrive\\Desktop\\AI_CANCER_DETECTION\\results\\preprocessing\\mass_benign_preprocessing_comparison.png",
+      "metrics": {
+        "lesion_roi_psnr_db": 39.34595236471199,
+        "lesion_roi_ssim": 0.935752513957018,
+        "raw_background_noise_std": 0.1813759058713913,
+        "wiener_background_noise_std": 0.18048949539661407,
+        "noise_reduction_percentage": 0.4887145410230491,
+        "raw_lesion_contrast": 0.15724601142153224,
+        "enhanced_lesion_contrast": 0.17109412508015706,
+        "contrast_gain": 0.013848113658624817,
+        "raw_lesion_gradient_energy": 0.09973267552255817,
+        "enhanced_lesion_gradient_energy": 0.1786691809941325
+      }
+    },
+    {
+      "case_id": "CALCIFICATION_P_00005_RIGHT_CC_ab1",
+      "abnormality_type": "CALCIFICATION",
+      "pathology": "MALIGNANT",
+      "label": 1,
+      "original_dimensions": [
+        2761,
+        5056
+      ],
+      "processed_dimensions": [
+        512,
+        512
+      ],
+      "figure_path": "C:\\Users\\sys\\OneDrive\\Desktop\\AI_CANCER_DETECTION\\results\\preprocessing\\calc_malignant_preprocessing_comparison.png",
+      "metrics": {
+        "lesion_roi_psnr_db": 41.944881085223344,
+        "lesion_roi_ssim": 0.9629749509992557,
+        "raw_background_noise_std": 0.22549428045749664,
+        "wiener_background_noise_std": 0.22497910261154175,
+        "noise_reduction_percentage": 0.22846602674935612,
+        "raw_lesion_contrast": 0.26970744159508475,
+        "enhanced_lesion_contrast": 0.19516489489231145,
+        "contrast_gain": -0.0745425467027733,
+        "raw_lesion_gradient_energy": 0.11651761568457711,
+        "enhanced_lesion_gradient_energy": 0.18341416245267603
+      }
+    },
+    {
+      "case_id": "CALCIFICATION_P_00007_LEFT_CC_ab1",
+      "abnormality_type": "CALCIFICATION",
+      "pathology": "BENIGN",
+      "label": 0,
+      "original_dimensions": [
+        2986,
+        5356
+      ],
+      "processed_dimensions": [
+        512,
+        512
+      ],
+      "figure_path": "C:\\Users\\sys\\OneDrive\\Desktop\\AI_CANCER_DETECTION\\results\\preprocessing\\calc_benign_preprocessing_comparison.png",
+      "metrics": {
+        "lesion_roi_psnr_db": 42.748282742335235,
+        "lesion_roi_ssim": 0.9698643058973645,
+        "raw_background_noise_std": 0.20199699699878693,
+        "wiener_background_noise_std": 0.20131471753120422,
+        "noise_reduction_percentage": 0.3377671173052579,
+        "raw_lesion_contrast": 0.08668194137748478,
+        "enhanced_lesion_contrast": 0.06756793847424418,
+        "contrast_gain": -0.0191140029032406,
+        "raw_lesion_gradient_energy": 0.08831604603133619,
+        "enhanced_lesion_gradient_energy": 0.10899221082363744
+      }
+    }
+  ],
+  "smoke_test": {
+    "total_tested": 100,
+    "successful": 100,
+    "failed": 0,
+    "nan_count": 0,
+    "inf_count": 0,
+    "output_range": [
+      0.0,
+      1.0
+    ]
+  },
+  "generated_figures": [
+    "mass_malignant_preprocessing_comparison.png",
+    "mass_benign_preprocessing_comparison.png",
+    "calc_malignant_preprocessing_comparison.png",
+    "calc_benign_preprocessing_comparison.png",
+    "lesion_preservation_mass_zoom.png",
+    "lesion_preservation_calc_zoom.png"
+  ]
+}

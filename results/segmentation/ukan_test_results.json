@@ -1,0 +1,18 @@
+{
+  "evaluation_timestamp": "2026-09-18 19:59:37",
+  "best_epoch": 10,
+  "test_dataset_size": 525,
+  "test_patients": 235,
+  "test_dice": 0.1845497442544538,
+  "test_dice_std": 0.2631671293293465,
+  "test_iou": 0.1309264044463194,
+  "test_iou_std": 0.2041604124981062,
+  "test_precision": 0.32258613020816324,
+  "test_precision_std": 0.383517568936296,
+  "test_recall": 0.26686560236115353,
+  "test_recall_std": 0.3748972352730535,
+  "test_specificity": 0.9940674284090107,
+  "test_specificity_std": 0.006382642456152618,
+  "test_pixel_accuracy": 0.9869190470377652,
+  "test_pixel_accuracy_std": 0.01764587497233353
+}

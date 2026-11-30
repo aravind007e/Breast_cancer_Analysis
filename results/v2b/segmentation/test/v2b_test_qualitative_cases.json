@@ -1,0 +1,86 @@
+[
+  {
+    "case_study_title": "Strong V2-B Test Improvement",
+    "case_id": "MASS_P_01560_RIGHT_MLO_ab1",
+    "patient_id": "P_01560",
+    "abnormality_type": "MASS",
+    "pathology": "BENIGN",
+    "gt_roi_area_px": 645,
+    "v2a_dice": 1.5503875966588546e-10,
+    "v2b_dice": 0.9465648855002622,
+    "dice_difference": 0.9465648853452234,
+    "figure_path": "results/v2b/segmentation/test\\figures\\v2b_test_case_1_strong_improvement_MASS_P_01560_RIGHT_MLO_ab1.png"
+  },
+  {
+    "case_study_title": "Similar V2-A / V2-B Test Result",
+    "case_id": "MASS_P_00366_RIGHT_CC_ab1",
+    "patient_id": "P_00366",
+    "abnormality_type": "MASS",
+    "pathology": "BENIGN",
+    "gt_roi_area_px": 418,
+    "v2a_dice": 0.6115581565755992,
+    "v2b_dice": 0.6027397260560389,
+    "dice_difference": -0.008818430519560327,
+    "figure_path": "results/v2b/segmentation/test\\figures\\v2b_test_case_2_similar_result_MASS_P_00366_RIGHT_CC_ab1.png"
+  },
+  {
+    "case_study_title": "V2-B Test Regression / Failure Case",
+    "case_id": "MASS_P_00149_LEFT_MLO_ab1",
+    "patient_id": "P_00149",
+    "abnormality_type": "MASS",
+    "pathology": "MALIGNANT",
+    "gt_roi_area_px": 817,
+    "v2a_dice": 0.7529880478210663,
+    "v2b_dice": 6.523157207663198e-11,
+    "dice_difference": -0.7529880477558347,
+    "figure_path": "results/v2b/segmentation/test\\figures\\v2b_test_case_3_regression_failure_MASS_P_00149_LEFT_MLO_ab1.png"
+  },
+  {
+    "case_study_title": "Small Test Microcalcification Cluster (<500 px)",
+    "case_id": "CALCIFICATION_P_00030_LEFT_CC_ab1",
+    "patient_id": "P_00030",
+    "abnormality_type": "CALCIFICATION",
+    "pathology": "BENIGN_WITHOUT_CALLBACK",
+    "gt_roi_area_px": 122,
+    "v2a_dice": 8.196721304756786e-10,
+    "v2b_dice": 0.5240641713775058,
+    "dice_difference": 0.5240641705578337,
+    "figure_path": "results/v2b/segmentation/test\\figures\\v2b_test_case_4_small_calcification_CALCIFICATION_P_00030_LEFT_CC_ab1.png"
+  },
+  {
+    "case_study_title": "Circumscribed / Spiculated Test Mass Lesion",
+    "case_id": "MASS_P_00611_RIGHT_MLO_ab1",
+    "patient_id": "P_00611",
+    "abnormality_type": "MASS",
+    "pathology": "BENIGN",
+    "gt_roi_area_px": 872,
+    "v2a_dice": 0.5980295566700479,
+    "v2b_dice": 0.956521739132922,
+    "dice_difference": 0.3584921824628742,
+    "figure_path": "results/v2b/segmentation/test\\figures\\v2b_test_case_5_mass_lesion_MASS_P_00611_RIGHT_MLO_ab1.png"
+  },
+  {
+    "case_study_title": "Benign Test Pathology Lesion",
+    "case_id": "MASS_P_01698_RIGHT_MLO_ab1",
+    "patient_id": "P_01698",
+    "abnormality_type": "MASS",
+    "pathology": "BENIGN",
+    "gt_roi_area_px": 290,
+    "v2a_dice": 0.35969664145615426,
+    "v2b_dice": 0.9166666666800214,
+    "dice_difference": 0.5569700252238672,
+    "figure_path": "results/v2b/segmentation/test\\figures\\v2b_test_case_6_benign_lesion_MASS_P_01698_RIGHT_MLO_ab1.png"
+  },
+  {
+    "case_study_title": "Malignant Test Invasive Lesion",
+    "case_id": "MASS_P_00892_LEFT_MLO_ab1",
+    "patient_id": "P_00892",
+    "abnormality_type": "MASS",
+    "pathology": "MALIGNANT",
+    "gt_roi_area_px": 2042,
+    "v2a_dice": 0.7630011909534934,
+    "v2b_dice": 0.9451249387568563,
+    "dice_difference": 0.18212374780336293,
+    "figure_path": "results/v2b/segmentation/test\\figures\\v2b_test_case_7_malignant_lesion_MASS_P_00892_LEFT_MLO_ab1.png"
+  }
+]

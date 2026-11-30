@@ -1,0 +1,7 @@
+{
+  "patient_level_splitting_verified": true,
+  "train_val_overlap_count": 0,
+  "train_test_overlap_count": 0,
+  "val_test_overlap_count": 0,
+  "status": "PASS - ZERO PATIENT LEAKAGE"
+}

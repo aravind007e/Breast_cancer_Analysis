@@ -1,0 +1,44 @@
+{
+  "experiment_name": "Full U-KAN Semantic Segmentation Training (Task 7)",
+  "start_time": "2026-09-18 19:27:03",
+  "random_seed": 42,
+  "device": "cpu",
+  "cohort_counts": {
+    "train_samples": 2500,
+    "val_samples": 541,
+    "test_samples": 525,
+    "train_patients": 1096,
+    "val_patients": 235,
+    "test_patients": 235
+  },
+  "hyperparameters": {
+    "architecture": "U-KAN",
+    "img_size": 512,
+    "in_channels": 1,
+    "out_channels": 1,
+    "init_features": 32,
+    "kan": {
+      "grid_size": 5,
+      "spline_order": 3,
+      "base_activation": "silu",
+      "grid_range": [
+        -1.0,
+        1.0
+      ]
+    },
+    "training": {
+      "batch_size": 8,
+      "epochs": 15,
+      "lr": 0.0003,
+      "min_lr": "1e-6",
+      "weight_decay": 0.0001,
+      "patience": 10,
+      "loss": {
+        "dice_weight": 0.6,
+        "bce_weight": 0.4
+      },
+      "mixed_precision": true
+    },
+    "checkpoint_path": "models/ukan_best.pth"
+  }
+}

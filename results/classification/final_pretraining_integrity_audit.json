@@ -1,0 +1,87 @@
+{
+  "audit_title": "Final Pre-Training Classification Integrity Audit",
+  "audit_date": "2026-09-18",
+  "model": "vit_base_patch16_224",
+  "dataset": "CBIS-DDSM",
+  "total_records": 3568,
+  "unique_patients": 1566,
+  "unique_physical_mammograms": 3103,
+  "multi_lesion_mammograms": 293,
+  "multi_lesion_records": 758,
+  "splits": {
+    "train": {
+      "records": 2501,
+      "patients": 1096,
+      "benign": 1470,
+      "malignant": 1031,
+      "benign_pct": 58.776489404238305,
+      "malignant_pct": 41.223510595761695
+    },
+    "val": {
+      "records": 541,
+      "patients": 235,
+      "benign": 330,
+      "malignant": 211,
+      "benign_pct": 60.998151571164506,
+      "malignant_pct": 39.00184842883549
+    },
+    "test": {
+      "records": 526,
+      "patients": 235,
+      "benign": 311,
+      "malignant": 215,
+      "benign_pct": 59.125475285171106,
+      "malignant_pct": 40.874524714828894
+    }
+  },
+  "patient_leakage_audit": {
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "val_test_overlap": 0,
+    "zero_leakage_confirmed": true
+  },
+  "patient_P_01563_audit": {
+    "total_records": 9,
+    "pathology": "BENIGN_WITHOUT_CALLBACK (all 9 records)",
+    "valid_records_with_crops": 8,
+    "records_missing_crop_and_mask": 1,
+    "missing_case_id": "CALCIFICATION_P_01563_RIGHT_MLO_ab2",
+    "reason_for_missing": "Missing native crop and mask in raw CBIS-DDSM DICOM repository",
+    "fallback_behavior": "Center crop fallback used in full pipeline; recommended exclusion in pure ROI benchmark",
+    "uses_ground_truth_test_mask": false,
+    "fabricates_lesion": false
+  },
+  "input_information_sources": {
+    "source_A_full_mammogram": "Input to U-KAN for lesion segmentation & bounding box localization",
+    "source_B_ground_truth_roi_crop": "High-res native crop used for ViT training and validation",
+    "source_C_ukan_predicted_roi_crop": "U-KAN predicted ROI used in automated end-to-end inference"
+  },
+  "stage_information_usage": {
+    "training": "Source B (Ground-Truth Lesion Crops 224x224) with training labels",
+    "validation": "Source B (Ground-Truth Lesion Crops 224x224) for validation F1 model selection",
+    "test_evaluation": "Source B for standalone ViT benchmark; Source C (via Source A) for end-to-end pipeline test",
+    "no_gt_mask_in_test_inference": true
+  },
+  "class_weights_verification": {
+    "source": "Calculated strictly from TRAINING split (2,501 records)",
+    "w0_benign": 0.8507,
+    "w1_malignant": 1.2129,
+    "val_test_contamination": false
+  },
+  "normalization_and_channels": {
+    "channels": 3,
+    "spatial_resolution": [
+      224,
+      224
+    ],
+    "normalization": "ImageNet (mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])",
+    "consistency_verified": true
+  },
+  "attention_hook_audit": {
+    "layers_hooked": 12,
+    "max_logit_difference": 0.0,
+    "alters_forward_computation": false,
+    "read_only": true
+  },
+  "pipeline_safety_verdict": "SAFE_TO_TRAIN"
+}

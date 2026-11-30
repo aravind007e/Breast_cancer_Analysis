@@ -1,0 +1,91 @@
+{
+    "creation_timestamp": "2026-09-20 12:23:08",
+    "version": "Baseline V1",
+    "cohort": {
+        "total_scans": 525,
+        "unique_patients": 235,
+        "benign_cases": 310,
+        "malignant_cases": 215,
+        "excluded_samples": [
+            "CALCIFICATION_P_01563_RIGHT_MLO_ab2"
+        ]
+    },
+    "models": {
+        "ukan_best": {
+            "path": "models/ukan_best.pth",
+            "md5": "3007cd864bb6d78f93d010b5ddeb8f12",
+            "size_bytes": 150941131,
+            "status": "FROZEN_IMMUTABLE"
+        },
+        "vit_best": {
+            "path": "models/vit_best.pth",
+            "md5": "d674ae94f9666d2a4b77ec6a8a63114f",
+            "size_bytes": 1029790757,
+            "status": "FROZEN_IMMUTABLE"
+        }
+    },
+    "results": {
+        "ukan_segmentation": {
+            "dice": 0.1845,
+            "iou": 0.1309,
+            "precision": 0.3226,
+            "recall": 0.2669,
+            "specificity": 0.9941,
+            "pixel_accuracy": 0.9869
+        },
+        "standalone_vit": {
+            "accuracy": 0.6533,
+            "precision": 0.5708,
+            "recall": 0.6186,
+            "specificity": 0.6774,
+            "binary_f1": 0.5938,
+            "macro_f1": 0.6457,
+            "roc_auc": 0.694,
+            "pr_auc": 0.6056
+        },
+        "end_to_end_v1": {
+            "accuracy": 0.5257,
+            "precision": 0.2821,
+            "recall": 0.1023,
+            "specificity": 0.8194,
+            "binary_f1": 0.1502,
+            "macro_f1": 0.4106,
+            "roc_auc": 0.3972,
+            "pr_auc": 0.3732,
+            "confusion_matrix": {
+                "tn": 254,
+                "fp": 56,
+                "fn": 193,
+                "tp": 22
+            }
+        }
+    },
+    "snapshot_manifest": [
+        "end_to_end/end_to_end_confusion_matrix.png",
+        "end_to_end/END_TO_END_EVALUATION_REPORT.md",
+        "end_to_end/end_to_end_metrics.json",
+        "end_to_end/end_to_end_predictions.csv",
+        "end_to_end/end_to_end_pr_curve.png",
+        "end_to_end/end_to_end_roc_curve.png",
+        "error_analysis/class_breakdown.csv",
+        "error_analysis/error_analysis_report.md",
+        "error_analysis/fallback_analysis.csv",
+        "error_analysis/false_negative_cases.csv",
+        "error_analysis/false_positive_cases.csv",
+        "error_analysis/mass_vs_calcification.csv",
+        "error_analysis/performance_by_abnormality.png",
+        "error_analysis/performance_by_class.png",
+        "error_analysis/roi_size_distribution.png",
+        "standalone_vit/vit_confusion_matrix.png",
+        "standalone_vit/vit_pr_curve.png",
+        "standalone_vit/vit_roc_curve.png",
+        "standalone_vit/vit_test_metrics.json",
+        "standalone_vit/vit_test_predictions.csv",
+        "segmentation/ukan_test_results.json",
+        "segmentation/UKAN_FORMAL_TRAINING_REPORT.md",
+        "segmentation/ukan_training_history.csv",
+        "segmentation/ukan_training_curves.png",
+        "preprocessing/preprocessing_verification_report.md",
+        "preprocessing/preprocessing_verification_report.json"
+    ]
+}

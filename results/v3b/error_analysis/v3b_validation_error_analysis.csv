@@ -1,0 +1,7 @@
+Category,Subgroup,Count,Accuracy_%,Macro_F1_%,ROC_AUC
+Pathology,BENIGN,209,77.03,43.51,
+Pathology,MALIGNANT,211,52.61,34.47,
+Abnormality,MASS,244,68.85,68.31,0.7061
+Abnormality,CALCIFICATION,297,69.7,63.67,0.6711
+ROI_Source,machine_roi,362,64.36,63.32,0.6509
+ROI_Source,fallback,179,79.33,71.91,0.7381

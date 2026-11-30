@@ -1,0 +1,22 @@
+{
+  "experiment": "V3-A Multi-Scale Machine-ROI ViT",
+  "stage1_best_epoch": 7,
+  "stage1_best_macro_f1": 0.6997867928385759,
+  "stage2_best_epoch": 17,
+  "stage2_best_macro_f1": 0.6598359484409386,
+  "total_training_time_min": 49.27197761535645,
+  "best_validation_metrics": {
+    "accuracy": 0.6746765249537893,
+    "precision": 0.5806451612903226,
+    "recall": 0.5971563981042654,
+    "specificity": 0.7242424242424242,
+    "binary_f1": 0.5887850467289719,
+    "macro_f1": 0.6598359484409386,
+    "roc_auc": 0.7122073818756284,
+    "pr_auc": 0.6254559257686747,
+    "tn": 239,
+    "fp": 91,
+    "fn": 85,
+    "tp": 126
+  }
+}

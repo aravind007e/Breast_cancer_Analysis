@@ -1,0 +1,55 @@
+{
+    "timestamp": "2026-09-20 12:08:07",
+    "pipeline": "Full Mammogram -> Resizing 512x512 -> Wiener (5,5) -> CLAHE (clip 2.5, tile 8x8) -> U-KAN (frozen) -> Predicted ROI Extraction (20% margin) -> ViT Resize (224x224, ImageNet norm) -> ViT (frozen) -> Classification (threshold 0.5)",
+    "checkpoints": {
+        "ukan_best": {
+            "path": "C:\\Users\\sys\\Desktop\\AI_CANCER_DETECTION\\models\\ukan_best.pth",
+            "size_bytes": 150941131,
+            "md5": "3007cd864bb6d78f93d010b5ddeb8f12"
+        },
+        "vit_best": {
+            "path": "C:\\Users\\sys\\Desktop\\AI_CANCER_DETECTION\\models\\vit_best.pth",
+            "size_bytes": 1029790757,
+            "md5": "d674ae94f9666d2a4b77ec6a8a63114f"
+        }
+    },
+    "test_cohort": {
+        "total_scans_evaluated": 525,
+        "unique_patients": 235,
+        "ground_truth_benign": 310,
+        "ground_truth_malignant": 215,
+        "malignant_prevalence": 0.4095238095238095
+    },
+    "ukan_segmentation_metrics": {
+        "mean_dice": 0.18454974095238094,
+        "mean_iou": 0.1309264019047619,
+        "mean_precision": 0.3225861447619048,
+        "mean_recall_sensitivity": 0.2668656114285714,
+        "mean_specificity": 0.994067420952381,
+        "mean_pixel_accuracy": 0.9869190323809522
+    },
+    "roi_diagnostics": {
+        "successful_predicted_masks": 453,
+        "fallback_roi_cases": 72,
+        "success_rate": 0.8628571428571429,
+        "fallback_rate": 0.13714285714285715,
+        "mean_detected_lesion_area_pixels": 1665.8918322295806,
+        "median_detected_lesion_area_pixels": 1372.0
+    },
+    "end_to_end_vit_classification_metrics": {
+        "accuracy": 0.5257142857142857,
+        "precision_malignant": 0.28205128205128205,
+        "recall_sensitivity_malignant": 0.10232558139534884,
+        "specificity_benign": 0.8193548387096774,
+        "binary_f1": 0.1501706484641638,
+        "macro_f1": 0.4106203308371017,
+        "roc_auc": 0.39719429857464367,
+        "pr_auc": 0.3731876050551031,
+        "confusion_matrix": {
+            "tn": 254,
+            "fp": 56,
+            "fn": 193,
+            "tp": 22
+        }
+    }
+}

@@ -1,0 +1,6 @@
+category,total_count,pct_of_errors,pct_of_cohort,fp_count,fn_count
+A. Severe segmentation failure,117,51.541850220264315,22.285714285714285,69,48
+B. Fallback ROI,34,14.977973568281937,6.476190476190475,20,14
+C. Partial ROI capture,41,18.06167400881057,7.809523809523809,29,12
+D. Classifier error despite good localization,35,15.418502202643172,6.666666666666667,21,14
+E. Other/uncertain,0,0.0,0.0,0,0

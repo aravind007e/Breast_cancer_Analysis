@@ -1,0 +1,65 @@
+{
+  "timestamp": "2026-09-20 11:41:17",
+  "model_architecture": "vit_base_patch16_224",
+  "checkpoint_path": "C:\\Users\\sys\\Desktop\\AI_CANCER_DETECTION\\models\\vit_best.pth",
+  "checkpoint_epoch": 14,
+  "validation_macro_f1": 0.7125961135188033,
+  "validation_roc_auc": 0.7642969984202211,
+  "validation_pr_auc": 0.6753430652141574,
+  "test_dataset": {
+    "total_scans_evaluated": 526,
+    "unique_patients": 235,
+    "benign_scans": 311,
+    "malignant_scans": 215,
+    "malignant_prevalence": 0.40874524714828897
+  },
+  "metrics": {
+    "accuracy": 0.6520912547528517,
+    "precision": 0.5683760683760684,
+    "recall_sensitivity": 0.6186046511627907,
+    "specificity": 0.6752411575562701,
+    "binary_f1": 0.5924276169265034,
+    "macro_f1": 0.6444725149309134,
+    "roc_auc": 0.6930083003065879,
+    "pr_auc": 0.6041928985754828
+  },
+  "confusion_matrix": {
+    "true_negatives": 210,
+    "false_positives": 101,
+    "false_negatives": 82,
+    "true_positives": 133
+  },
+  "classification_report": {
+    "Benign (0)": {
+      "precision": 0.7191780821917808,
+      "recall": 0.6752411575562701,
+      "f1-score": 0.6965174129353234,
+      "support": 311.0
+    },
+    "Malignant (1)": {
+      "precision": 0.5683760683760684,
+      "recall": 0.6186046511627907,
+      "f1-score": 0.5924276169265034,
+      "support": 215.0
+    },
+    "accuracy": 0.6520912547528517,
+    "macro avg": {
+      "precision": 0.6437770752839246,
+      "recall": 0.6469229043595304,
+      "f1-score": 0.6444725149309134,
+      "support": 526.0
+    },
+    "weighted avg": {
+      "precision": 0.6575384757842176,
+      "recall": 0.6520912547528517,
+      "f1-score": 0.6539712035400833,
+      "support": 526.0
+    }
+  },
+  "file_artifacts": {
+    "predictions_csv": "C:\\Users\\sys\\Desktop\\AI_CANCER_DETECTION\\results\\classification\\test\\vit_test_predictions.csv",
+    "confusion_matrix_png": "C:\\Users\\sys\\Desktop\\AI_CANCER_DETECTION\\results\\classification\\test\\vit_confusion_matrix.png",
+    "roc_curve_png": "C:\\Users\\sys\\Desktop\\AI_CANCER_DETECTION\\results\\classification\\test\\vit_roc_curve.png",
+    "pr_curve_png": "C:\\Users\\sys\\Desktop\\AI_CANCER_DETECTION\\results\\classification\\test\\vit_pr_curve.png"
+  }
+}

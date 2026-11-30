@@ -1,0 +1,1055 @@
+{
+  "calc_case_description_train_set.csv": {
+    "num_rows": 1546,
+    "num_cols": 14,
+    "columns": [
+      "patient_id",
+      "breast density",
+      "left or right breast",
+      "image view",
+      "abnormality id",
+      "abnormality type",
+      "calc type",
+      "calc distribution",
+      "assessment",
+      "pathology",
+      "subtlety",
+      "image file path",
+      "cropped image file path",
+      "ROI mask file path"
+    ],
+    "null_counts": {
+      "patient_id": 0,
+      "breast density": 0,
+      "left or right breast": 0,
+      "image view": 0,
+      "abnormality id": 0,
+      "abnormality type": 0,
+      "calc type": 20,
+      "calc distribution": 376,
+      "assessment": 0,
+      "pathology": 0,
+      "subtlety": 0,
+      "image file path": 0,
+      "cropped image file path": 0,
+      "ROI mask file path": 0
+    },
+    "unique_stats": {
+      "patient_id": "602 unique values",
+      "breast density": {
+        "3": 539,
+        "2": 501,
+        "4": 331,
+        "1": 175
+      },
+      "left or right breast": {
+        "LEFT": 818,
+        "RIGHT": 728
+      },
+      "image view": {
+        "MLO": 807,
+        "CC": 739
+      },
+      "abnormality id": {
+        "1": 1172,
+        "2": 219,
+        "3": 88,
+        "4": 35,
+        "5": 20,
+        "6": 10,
+        "7": 2
+      },
+      "abnormality type": {
+        "calcification": 1546
+      },
+      "calc type": "45 unique values",
+      "calc distribution": {
+        "CLUSTERED": 740,
+        "NaN": 376,
+        "SEGMENTAL": 168,
+        "REGIONAL": 99,
+        "LINEAR": 90,
+        "DIFFUSELY_SCATTERED": 37,
+        "CLUSTERED-LINEAR": 25,
+        "CLUSTERED-SEGMENTAL": 5,
+        "LINEAR-SEGMENTAL": 5,
+        "REGIONAL-REGIONAL": 1
+      },
+      "assessment": {
+        "4": 753,
+        "2": 482,
+        "5": 159,
+        "3": 89,
+        "0": 63
+      },
+      "pathology": {
+        "MALIGNANT": 544,
+        "BENIGN": 528,
+        "BENIGN_WITHOUT_CALLBACK": 474
+      },
+      "subtlety": {
+        "3": 502,
+        "5": 361,
+        "4": 346,
+        "2": 242,
+        "1": 95
+      },
+      "image file path": "1227 unique values",
+      "cropped image file path": "1546 unique values",
+      "ROI mask file path": "1546 unique values"
+    },
+    "sample_records": [
+      {
+        "patient_id": "P_00005",
+        "breast density": 3,
+        "left or right breast": "RIGHT",
+        "image view": "CC",
+        "abnormality id": 1,
+        "abnormality type": "calcification",
+        "calc type": "AMORPHOUS",
+        "calc distribution": "CLUSTERED",
+        "assessment": 3,
+        "pathology": "MALIGNANT",
+        "subtlety": 3,
+        "image file path": "Calc-Training_P_00005_RIGHT_CC/1.3.6.1.4.1.9590.100.1.2.408909860712120272633130274602115723157/1.3.6.1.4.1.9590.100.1.2.47414316010368386519740343172775938548/000000.dcm",
+        "cropped image file path": "Calc-Training_P_00005_RIGHT_CC_1/1.3.6.1.4.1.9590.100.1.2.328778919012412769218080124214088709081/1.3.6.1.4.1.9590.100.1.2.393344010211719049419601138200355094682/000001.dcm\n",
+        "ROI mask file path": "Calc-Training_P_00005_RIGHT_CC_1/1.3.6.1.4.1.9590.100.1.2.328778919012412769218080124214088709081/1.3.6.1.4.1.9590.100.1.2.393344010211719049419601138200355094682/000000.dcm"
+      },
+      {
+        "patient_id": "P_00005",
+        "breast density": 3,
+        "left or right breast": "RIGHT",
+        "image view": "MLO",
+        "abnormality id": 1,
+        "abnormality type": "calcification",
+        "calc type": "AMORPHOUS",
+        "calc distribution": "CLUSTERED",
+        "assessment": 3,
+        "pathology": "MALIGNANT",
+        "subtlety": 3,
+        "image file path": "Calc-Training_P_00005_RIGHT_MLO/1.3.6.1.4.1.9590.100.1.2.427517897311902339923511678883689433338/1.3.6.1.4.1.9590.100.1.2.250596608311207922527805669693579696727/000000.dcm",
+        "cropped image file path": "Calc-Training_P_00005_RIGHT_MLO_1/1.3.6.1.4.1.9590.100.1.2.67512362210319636108148504382680781938/1.3.6.1.4.1.9590.100.1.2.296281207812130400303493285473798422894/000001.dcm\n",
+        "ROI mask file path": "Calc-Training_P_00005_RIGHT_MLO_1/1.3.6.1.4.1.9590.100.1.2.67512362210319636108148504382680781938/1.3.6.1.4.1.9590.100.1.2.296281207812130400303493285473798422894/000000.dcm"
+      },
+      {
+        "patient_id": "P_00007",
+        "breast density": 4,
+        "left or right breast": "LEFT",
+        "image view": "CC",
+        "abnormality id": 1,
+        "abnormality type": "calcification",
+        "calc type": "PLEOMORPHIC",
+        "calc distribution": "LINEAR",
+        "assessment": 4,
+        "pathology": "BENIGN",
+        "subtlety": 4,
+        "image file path": "Calc-Training_P_00007_LEFT_CC/1.3.6.1.4.1.9590.100.1.2.201322325113694962619881476352450072222/1.3.6.1.4.1.9590.100.1.2.228699627313487111012474405462022068297/000000.dcm",
+        "cropped image file path": "Calc-Training_P_00007_LEFT_CC_1/1.3.6.1.4.1.9590.100.1.2.241202057913673145232234613012384759880/1.3.6.1.4.1.9590.100.1.2.314135871111943890422150247820137952041/000001.dcm\n",
+        "ROI mask file path": "Calc-Training_P_00007_LEFT_CC_1/1.3.6.1.4.1.9590.100.1.2.241202057913673145232234613012384759880/1.3.6.1.4.1.9590.100.1.2.314135871111943890422150247820137952041/000000.dcm"
+      }
+    ]
+  },
+  "calc_case_description_test_set.csv": {
+    "num_rows": 326,
+    "num_cols": 14,
+    "columns": [
+      "patient_id",
+      "breast density",
+      "left or right breast",
+      "image view",
+      "abnormality id",
+      "abnormality type",
+      "calc type",
+      "calc distribution",
+      "assessment",
+      "pathology",
+      "subtlety",
+      "image file path",
+      "cropped image file path",
+      "ROI mask file path"
+    ],
+    "null_counts": {
+      "patient_id": 0,
+      "breast density": 0,
+      "left or right breast": 0,
+      "image view": 0,
+      "abnormality id": 0,
+      "abnormality type": 0,
+      "calc type": 4,
+      "calc distribution": 63,
+      "assessment": 0,
+      "pathology": 0,
+      "subtlety": 0,
+      "image file path": 0,
+      "cropped image file path": 0,
+      "ROI mask file path": 0
+    },
+    "unique_stats": {
+      "patient_id": "151 unique values",
+      "breast density": {
+        "2": 115,
+        "3": 115,
+        "4": 70,
+        "1": 24,
+        "0": 2
+      },
+      "left or right breast": {
+        "LEFT": 184,
+        "RIGHT": 142
+      },
+      "image view": {
+        "MLO": 177,
+        "CC": 149
+      },
+      "abnormality id": {
+        "1": 269,
+        "2": 48,
+        "3": 6,
+        "4": 2,
+        "5": 1
+      },
+      "abnormality type": {
+        "calcification": 326
+      },
+      "calc type": "20 unique values",
+      "calc distribution": {
+        "CLUSTERED": 195,
+        "NaN": 63,
+        "SEGMENTAL": 34,
+        "LINEAR": 22,
+        "CLUSTERED-LINEAR": 4,
+        "DIFFUSELY_SCATTERED": 3,
+        "REGIONAL": 3,
+        "LINEAR-SEGMENTAL": 2
+      },
+      "assessment": {
+        "4": 178,
+        "2": 71,
+        "5": 40,
+        "3": 24,
+        "0": 13
+      },
+      "pathology": {
+        "BENIGN": 130,
+        "MALIGNANT": 129,
+        "BENIGN_WITHOUT_CALLBACK": 67
+      },
+      "subtlety": {
+        "3": 104,
+        "4": 76,
+        "5": 66,
+        "2": 56,
+        "1": 24
+      },
+      "image file path": "284 unique values",
+      "cropped image file path": "326 unique values",
+      "ROI mask file path": "326 unique values"
+    },
+    "sample_records": [
+      {
+        "patient_id": "P_00038",
+        "breast density": 2,
+        "left or right breast": "LEFT",
+        "image view": "CC",
+        "abnormality id": 1,
+        "abnormality type": "calcification",
+        "calc type": "PUNCTATE-PLEOMORPHIC",
+        "calc distribution": "CLUSTERED",
+        "assessment": 4,
+        "pathology": "BENIGN",
+        "subtlety": 2,
+        "image file path": "Calc-Test_P_00038_LEFT_CC/1.3.6.1.4.1.9590.100.1.2.85935434310203356712688695661986996009/1.3.6.1.4.1.9590.100.1.2.374115997511889073021386151921807063992/000000.dcm",
+        "cropped image file path": "Calc-Test_P_00038_LEFT_CC_1/1.3.6.1.4.1.9590.100.1.2.161465562211359959230647609981488894942/1.3.6.1.4.1.9590.100.1.2.419081637812053404913157930753972718515/000001.dcm\n",
+        "ROI mask file path": "Calc-Test_P_00038_LEFT_CC_1/1.3.6.1.4.1.9590.100.1.2.161465562211359959230647609981488894942/1.3.6.1.4.1.9590.100.1.2.419081637812053404913157930753972718515/000000.dcm"
+      },
+      {
+        "patient_id": "P_00038",
+        "breast density": 2,
+        "left or right breast": "LEFT",
+        "image view": "MLO",
+        "abnormality id": 1,
+        "abnormality type": "calcification",
+        "calc type": "PUNCTATE-PLEOMORPHIC",
+        "calc distribution": "CLUSTERED",
+        "assessment": 4,
+        "pathology": "BENIGN",
+        "subtlety": 2,
+        "image file path": "Calc-Test_P_00038_LEFT_MLO/1.3.6.1.4.1.9590.100.1.2.384159464510350889125645400702639717613/1.3.6.1.4.1.9590.100.1.2.174390361112646747718661211471328897934/000000.dcm",
+        "cropped image file path": "Calc-Test_P_00038_LEFT_MLO_1/1.3.6.1.4.1.9590.100.1.2.29112199613143138535387754440942211739/1.3.6.1.4.1.9590.100.1.2.188613955710170417803011787532523988680/000001.dcm\n",
+        "ROI mask file path": "Calc-Test_P_00038_LEFT_MLO_1/1.3.6.1.4.1.9590.100.1.2.29112199613143138535387754440942211739/1.3.6.1.4.1.9590.100.1.2.188613955710170417803011787532523988680/000000.dcm"
+      },
+      {
+        "patient_id": "P_00038",
+        "breast density": 2,
+        "left or right breast": "RIGHT",
+        "image view": "CC",
+        "abnormality id": 1,
+        "abnormality type": "calcification",
+        "calc type": "VASCULAR",
+        "calc distribution": NaN,
+        "assessment": 2,
+        "pathology": "BENIGN_WITHOUT_CALLBACK",
+        "subtlety": 5,
+        "image file path": "Calc-Test_P_00038_RIGHT_CC/1.3.6.1.4.1.9590.100.1.2.177706148911820252341905176394069228468/1.3.6.1.4.1.9590.100.1.2.263861248711313923336051913560309963304/000000.dcm",
+        "cropped image file path": "Calc-Test_P_00038_RIGHT_CC_1/1.3.6.1.4.1.9590.100.1.2.200764632211227648028305709420627883105/1.3.6.1.4.1.9590.100.1.2.244876997513875090239564803900035037851/000001.dcm\n",
+        "ROI mask file path": "Calc-Test_P_00038_RIGHT_CC_1/1.3.6.1.4.1.9590.100.1.2.200764632211227648028305709420627883105/1.3.6.1.4.1.9590.100.1.2.244876997513875090239564803900035037851/000000.dcm"
+      }
+    ]
+  },
+  "mass_case_description_train_set.csv": {
+    "num_rows": 1318,
+    "num_cols": 14,
+    "columns": [
+      "patient_id",
+      "breast_density",
+      "left or right breast",
+      "image view",
+      "abnormality id",
+      "abnormality type",
+      "mass shape",
+      "mass margins",
+      "assessment",
+      "pathology",
+      "subtlety",
+      "image file path",
+      "cropped image file path",
+      "ROI mask file path"
+    ],
+    "null_counts": {
+      "patient_id": 0,
+      "breast_density": 0,
+      "left or right breast": 0,
+      "image view": 0,
+      "abnormality id": 0,
+      "abnormality type": 0,
+      "mass shape": 4,
+      "mass margins": 43,
+      "assessment": 0,
+      "pathology": 0,
+      "subtlety": 0,
+      "image file path": 0,
+      "cropped image file path": 0,
+      "ROI mask file path": 0
+    },
+    "unique_stats": {
+      "patient_id": "691 unique values",
+      "breast_density": {
+        "2": 585,
+        "3": 337,
+        "1": 287,
+        "4": 109
+      },
+      "left or right breast": {
+        "RIGHT": 687,
+        "LEFT": 631
+      },
+      "image view": {
+        "MLO": 711,
+        "CC": 607
+      },
+      "abnormality id": {
+        "1": 1216,
+        "2": 68,
+        "3": 23,
+        "4": 7,
+        "5": 2,
+        "6": 2
+      },
+      "abnormality type": {
+        "mass": 1318
+      },
+      "mass shape": {
+        "IRREGULAR": 351,
+        "OVAL": 321,
+        "LOBULATED": 305,
+        "ROUND": 123,
+        "ARCHITECTURAL_DISTORTION": 80,
+        "IRREGULAR-ARCHITECTURAL_DISTORTION": 45,
+        "LYMPH_NODE": 26,
+        "ASYMMETRIC_BREAST_TISSUE": 20,
+        "FOCAL_ASYMMETRIC_DENSITY": 19,
+        "OVAL-LYMPH_NODE": 6,
+        "LOBULATED-IRREGULAR": 5,
+        "NaN": 4,
+        "LOBULATED-LYMPH_NODE": 3,
+        "ROUND-OVAL": 3,
+        "LOBULATED-ARCHITECTURAL_DISTORTION": 2,
+        "IRREGULAR-FOCAL_ASYMMETRIC_DENSITY": 2,
+        "LOBULATED-OVAL": 1,
+        "ROUND-IRREGULAR-ARCHITECTURAL_DISTORTION": 1,
+        "ROUND-LOBULATED": 1
+      },
+      "mass margins": {
+        "CIRCUMSCRIBED": 305,
+        "SPICULATED": 281,
+        "ILL_DEFINED": 278,
+        "OBSCURED": 197,
+        "MICROLOBULATED": 108,
+        "NaN": 43,
+        "CIRCUMSCRIBED-ILL_DEFINED": 27,
+        "ILL_DEFINED-SPICULATED": 25,
+        "OBSCURED-ILL_DEFINED": 19,
+        "CIRCUMSCRIBED-OBSCURED": 19,
+        "OBSCURED-SPICULATED": 4,
+        "OBSCURED-ILL_DEFINED-SPICULATED": 4,
+        "MICROLOBULATED-ILL_DEFINED": 3,
+        "MICROLOBULATED-ILL_DEFINED-SPICULATED": 2,
+        "MICROLOBULATED-SPICULATED": 2,
+        "CIRCUMSCRIBED-MICROLOBULATED": 1
+      },
+      "assessment": {
+        "4": 533,
+        "5": 299,
+        "3": 279,
+        "0": 129,
+        "2": 77,
+        "1": 1
+      },
+      "pathology": {
+        "MALIGNANT": 637,
+        "BENIGN": 577,
+        "BENIGN_WITHOUT_CALLBACK": 104
+      },
+      "subtlety": {
+        "5": 543,
+        "4": 375,
+        "3": 257,
+        "2": 100,
+        "1": 41,
+        "0": 2
+      },
+      "image file path": "1231 unique values",
+      "cropped image file path": "1318 unique values",
+      "ROI mask file path": "1318 unique values"
+    },
+    "sample_records": [
+      {
+        "patient_id": "P_00001",
+        "breast_density": 3,
+        "left or right breast": "LEFT",
+        "image view": "CC",
+        "abnormality id": 1,
+        "abnormality type": "mass",
+        "mass shape": "IRREGULAR-ARCHITECTURAL_DISTORTION",
+        "mass margins": "SPICULATED",
+        "assessment": 4,
+        "pathology": "MALIGNANT",
+        "subtlety": 4,
+        "image file path": "Mass-Training_P_00001_LEFT_CC/1.3.6.1.4.1.9590.100.1.2.422112722213189649807611434612228974994/1.3.6.1.4.1.9590.100.1.2.342386194811267636608694132590482924515/000000.dcm",
+        "cropped image file path": "Mass-Training_P_00001_LEFT_CC_1/1.3.6.1.4.1.9590.100.1.2.108268213011361124203859148071588939106/1.3.6.1.4.1.9590.100.1.2.296736403313792599626368780122205399650/000000.dcm",
+        "ROI mask file path": "Mass-Training_P_00001_LEFT_CC_1/1.3.6.1.4.1.9590.100.1.2.108268213011361124203859148071588939106/1.3.6.1.4.1.9590.100.1.2.296736403313792599626368780122205399650/000001.dcm\n"
+      },
+      {
+        "patient_id": "P_00001",
+        "breast_density": 3,
+        "left or right breast": "LEFT",
+        "image view": "MLO",
+        "abnormality id": 1,
+        "abnormality type": "mass",
+        "mass shape": "IRREGULAR-ARCHITECTURAL_DISTORTION",
+        "mass margins": "SPICULATED",
+        "assessment": 4,
+        "pathology": "MALIGNANT",
+        "subtlety": 4,
+        "image file path": "Mass-Training_P_00001_LEFT_MLO/1.3.6.1.4.1.9590.100.1.2.319478999311971442426185353560182990988/1.3.6.1.4.1.9590.100.1.2.359308329312397897125630708681441180834/000000.dcm",
+        "cropped image file path": "Mass-Training_P_00001_LEFT_MLO_1/1.3.6.1.4.1.9590.100.1.2.188473874511440575807446266233629582526/1.3.6.1.4.1.9590.100.1.2.227955274711225756835838775062793186053/000000.dcm",
+        "ROI mask file path": "Mass-Training_P_00001_LEFT_MLO_1/1.3.6.1.4.1.9590.100.1.2.188473874511440575807446266233629582526/1.3.6.1.4.1.9590.100.1.2.227955274711225756835838775062793186053/000001.dcm\n"
+      },
+      {
+        "patient_id": "P_00004",
+        "breast_density": 3,
+        "left or right breast": "LEFT",
+        "image view": "CC",
+        "abnormality id": 1,
+        "abnormality type": "mass",
+        "mass shape": "ARCHITECTURAL_DISTORTION",
+        "mass margins": "ILL_DEFINED",
+        "assessment": 4,
+        "pathology": "BENIGN",
+        "subtlety": 3,
+        "image file path": "Mass-Training_P_00004_LEFT_CC/1.3.6.1.4.1.9590.100.1.2.347107867812656628709864319310977895697/1.3.6.1.4.1.9590.100.1.2.89180046211022531834352631483669346540/000000.dcm",
+        "cropped image file path": "Mass-Training_P_00004_LEFT_CC_1/1.3.6.1.4.1.9590.100.1.2.414182170112396175925115449620455230167/1.3.6.1.4.1.9590.100.1.2.429120414011832984817094399141838850375/000000.dcm",
+        "ROI mask file path": "Mass-Training_P_00004_LEFT_CC_1/1.3.6.1.4.1.9590.100.1.2.414182170112396175925115449620455230167/1.3.6.1.4.1.9590.100.1.2.429120414011832984817094399141838850375/000001.dcm\n"
+      }
+    ]
+  },
+  "mass_case_description_test_set.csv": {
+    "num_rows": 378,
+    "num_cols": 14,
+    "columns": [
+      "patient_id",
+      "breast_density",
+      "left or right breast",
+      "image view",
+      "abnormality id",
+      "abnormality type",
+      "mass shape",
+      "mass margins",
+      "assessment",
+      "pathology",
+      "subtlety",
+      "image file path",
+      "cropped image file path",
+      "ROI mask file path"
+    ],
+    "null_counts": {
+      "patient_id": 0,
+      "breast_density": 0,
+      "left or right breast": 0,
+      "image view": 0,
+      "abnormality id": 0,
+      "abnormality type": 0,
+      "mass shape": 0,
+      "mass margins": 17,
+      "assessment": 0,
+      "pathology": 0,
+      "subtlety": 0,
+      "image file path": 0,
+      "cropped image file path": 0,
+      "ROI mask file path": 0
+    },
+    "unique_stats": {
+      "patient_id": "201 unique values",
+      "breast_density": {
+        "2": 172,
+        "3": 112,
+        "1": 50,
+        "4": 44
+      },
+      "left or right breast": {
+        "RIGHT": 192,
+        "LEFT": 186
+      },
+      "image view": {
+        "MLO": 201,
+        "CC": 177
+      },
+      "abnormality id": {
+        "1": 354,
+        "2": 16,
+        "3": 5,
+        "4": 3
+      },
+      "abnormality type": {
+        "mass": 378
+      },
+      "mass shape": {
+        "IRREGULAR": 113,
+        "OVAL": 91,
+        "LOBULATED": 79,
+        "ROUND": 41,
+        "ARCHITECTURAL_DISTORTION": 23,
+        "LYMPH_NODE": 9,
+        "IRREGULAR-ARCHITECTURAL_DISTORTION": 7,
+        "FOCAL_ASYMMETRIC_DENSITY": 6,
+        "ASYMMETRIC_BREAST_TISSUE": 5,
+        "OVAL-LOBULATED": 1,
+        "IRREGULAR-ASYMMETRIC_BREAST_TISSUE": 1,
+        "LOBULATED-LYMPH_NODE": 1,
+        "LOBULATED-IRREGULAR": 1
+      },
+      "mass margins": {
+        "ILL_DEFINED": 92,
+        "CIRCUMSCRIBED": 87,
+        "SPICULATED": 82,
+        "OBSCURED": 50,
+        "MICROLOBULATED": 21,
+        "NaN": 17,
+        "ILL_DEFINED-SPICULATED": 5,
+        "OBSCURED-ILL_DEFINED": 5,
+        "CIRCUMSCRIBED-OBSCURED-ILL_DEFINED": 4,
+        "CIRCUMSCRIBED-OBSCURED": 3,
+        "CIRCUMSCRIBED-MICROLOBULATED-ILL_DEFINED": 3,
+        "OBSCURED-CIRCUMSCRIBED": 2,
+        "CIRCUMSCRIBED-ILL_DEFINED": 2,
+        "MICROLOBULATED-ILL_DEFINED": 2,
+        "CIRCUMSCRIBED-SPICULATED": 1,
+        "OBSCURED-ILL_DEFINED-SPICULATED": 1,
+        "CIRCUMSCRIBED-MICROLOBULATED": 1
+      },
+      "assessment": {
+        "4": 169,
+        "3": 85,
+        "5": 75,
+        "0": 33,
+        "2": 14,
+        "1": 2
+      },
+      "pathology": {
+        "BENIGN": 194,
+        "MALIGNANT": 147,
+        "BENIGN_WITHOUT_CALLBACK": 37
+      },
+      "subtlety": {
+        "5": 144,
+        "3": 101,
+        "4": 78,
+        "2": 41,
+        "1": 14
+      },
+      "image file path": "361 unique values",
+      "cropped image file path": "378 unique values",
+      "ROI mask file path": "378 unique values"
+    },
+    "sample_records": [
+      {
+        "patient_id": "P_00016",
+        "breast_density": 4,
+        "left or right breast": "LEFT",
+        "image view": "CC",
+        "abnormality id": 1,
+        "abnormality type": "mass",
+        "mass shape": "IRREGULAR",
+        "mass margins": "SPICULATED",
+        "assessment": 5,
+        "pathology": "MALIGNANT",
+        "subtlety": 5,
+        "image file path": "Mass-Test_P_00016_LEFT_CC/1.3.6.1.4.1.9590.100.1.2.416403281812750683720028031170500130104/1.3.6.1.4.1.9590.100.1.2.245063149211255120613007755642780114172/000000.dcm",
+        "cropped image file path": "Mass-Test_P_00016_LEFT_CC_1/1.3.6.1.4.1.9590.100.1.2.259596319110047779433501728143778409887/1.3.6.1.4.1.9590.100.1.2.30820586311062570442302321942433426184/000000.dcm",
+        "ROI mask file path": "Mass-Test_P_00016_LEFT_CC_1/1.3.6.1.4.1.9590.100.1.2.259596319110047779433501728143778409887/1.3.6.1.4.1.9590.100.1.2.30820586311062570442302321942433426184/000001.dcm\n"
+      },
+      {
+        "patient_id": "P_00016",
+        "breast_density": 4,
+        "left or right breast": "LEFT",
+        "image view": "MLO",
+        "abnormality id": 1,
+        "abnormality type": "mass",
+        "mass shape": "IRREGULAR",
+        "mass margins": "SPICULATED",
+        "assessment": 5,
+        "pathology": "MALIGNANT",
+        "subtlety": 5,
+        "image file path": "Mass-Test_P_00016_LEFT_MLO/1.3.6.1.4.1.9590.100.1.2.125010935311829990124529079264106154392/1.3.6.1.4.1.9590.100.1.2.85952214611170506017891429690540035518/000000.dcm",
+        "cropped image file path": "Mass-Test_P_00016_LEFT_MLO_1/1.3.6.1.4.1.9590.100.1.2.207144238612220754118040203520552715563/1.3.6.1.4.1.9590.100.1.2.381440141511137044327302306604206077287/000000.dcm",
+        "ROI mask file path": "Mass-Test_P_00016_LEFT_MLO_1/1.3.6.1.4.1.9590.100.1.2.207144238612220754118040203520552715563/1.3.6.1.4.1.9590.100.1.2.381440141511137044327302306604206077287/000001.dcm\n"
+      },
+      {
+        "patient_id": "P_00017",
+        "breast_density": 2,
+        "left or right breast": "LEFT",
+        "image view": "CC",
+        "abnormality id": 1,
+        "abnormality type": "mass",
+        "mass shape": "ROUND",
+        "mass margins": "CIRCUMSCRIBED",
+        "assessment": 4,
+        "pathology": "MALIGNANT",
+        "subtlety": 4,
+        "image file path": "Mass-Test_P_00017_LEFT_CC/1.3.6.1.4.1.9590.100.1.2.289610447411344525237308079592285912683/1.3.6.1.4.1.9590.100.1.2.22131189612893294827907969600765582967/000000.dcm",
+        "cropped image file path": "Mass-Test_P_00017_LEFT_CC_1/1.3.6.1.4.1.9590.100.1.2.265130777712709757209861180301164730118/1.3.6.1.4.1.9590.100.1.2.212143028513012144941507232513982203672/000000.dcm",
+        "ROI mask file path": "Mass-Test_P_00017_LEFT_CC_1/1.3.6.1.4.1.9590.100.1.2.265130777712709757209861180301164730118/1.3.6.1.4.1.9590.100.1.2.212143028513012144941507232513982203672/000001.dcm\n"
+      }
+    ]
+  },
+  "dicom_info.csv": {
+    "num_rows": 10237,
+    "num_cols": 38,
+    "columns": [
+      "file_path",
+      "image_path",
+      "AccessionNumber",
+      "BitsAllocated",
+      "BitsStored",
+      "BodyPartExamined",
+      "Columns",
+      "ContentDate",
+      "ContentTime",
+      "ConversionType",
+      "HighBit",
+      "InstanceNumber",
+      "LargestImagePixelValue",
+      "Laterality",
+      "Modality",
+      "PatientBirthDate",
+      "PatientID",
+      "PatientName",
+      "PatientOrientation",
+      "PatientSex",
+      "PhotometricInterpretation",
+      "PixelRepresentation",
+      "ReferringPhysicianName",
+      "Rows",
+      "SOPClassUID",
+      "SOPInstanceUID",
+      "SamplesPerPixel",
+      "SecondaryCaptureDeviceManufacturer",
+      "SecondaryCaptureDeviceManufacturerModelName",
+      "SeriesDescription",
+      "SeriesInstanceUID",
+      "SeriesNumber",
+      "SmallestImagePixelValue",
+      "SpecificCharacterSet",
+      "StudyDate",
+      "StudyID",
+      "StudyInstanceUID",
+      "StudyTime"
+    ],
+    "null_counts": {
+      "file_path": 0,
+      "image_path": 0,
+      "AccessionNumber": 10237,
+      "BitsAllocated": 0,
+      "BitsStored": 0,
+      "BodyPartExamined": 0,
+      "Columns": 0,
+      "ContentDate": 0,
+      "ContentTime": 0,
+      "ConversionType": 0,
+      "HighBit": 0,
+      "InstanceNumber": 0,
+      "LargestImagePixelValue": 0,
+      "Laterality": 566,
+      "Modality": 0,
+      "PatientBirthDate": 10237,
+      "PatientID": 0,
+      "PatientName": 0,
+      "PatientOrientation": 0,
+      "PatientSex": 10237,
+      "PhotometricInterpretation": 0,
+      "PixelRepresentation": 0,
+      "ReferringPhysicianName": 10237,
+      "Rows": 0,
+      "SOPClassUID": 0,
+      "SOPInstanceUID": 0,
+      "SamplesPerPixel": 0,
+      "SecondaryCaptureDeviceManufacturer": 0,
+      "SecondaryCaptureDeviceManufacturerModelName": 0,
+      "SeriesDescription": 566,
+      "SeriesInstanceUID": 0,
+      "SeriesNumber": 0,
+      "SmallestImagePixelValue": 0,
+      "SpecificCharacterSet": 0,
+      "StudyDate": 566,
+      "StudyID": 0,
+      "StudyInstanceUID": 0,
+      "StudyTime": 566
+    },
+    "unique_stats": {
+      "file_path": "10237 unique values",
+      "image_path": "10237 unique values",
+      "AccessionNumber": {
+        "NaN": 10237
+      },
+      "BitsAllocated": {
+        "16": 6670,
+        "8": 3567
+      },
+      "BitsStored": {
+        "16": 6670,
+        "8": 3567
+      },
+      "BodyPartExamined": {
+        "BREAST": 9671,
+        "Left Breast": 318,
+        "Right Breast": 248
+      },
+      "Columns": "1208 unique values",
+      "ContentDate": {
+        "20160503": 5252,
+        "20160426": 4794,
+        "20160601": 103,
+        "20160414": 87,
+        "20170921": 1
+      },
+      "ContentTime": "6774 unique values",
+      "ConversionType": {
+        "WSD": 10237
+      },
+      "HighBit": {
+        "15": 6670,
+        "7": 3567
+      },
+      "InstanceNumber": {
+        "1": 10237
+      },
+      "LargestImagePixelValue": "235 unique values",
+      "Laterality": {
+        "L": 4912,
+        "R": 4759,
+        "NaN": 566
+      },
+      "Modality": {
+        "MG": 10237
+      },
+      "PatientBirthDate": {
+        "NaN": 10237
+      },
+      "PatientID": "6990 unique values",
+      "PatientName": "6575 unique values",
+      "PatientOrientation": {
+        "MLO": 5434,
+        "CC": 4803
+      },
+      "PatientSex": {
+        "NaN": 10237
+      },
+      "PhotometricInterpretation": {
+        "MONOCHROME2": 10237
+      },
+      "PixelRepresentation": {
+        "0": 10237
+      },
+      "ReferringPhysicianName": {
+        "NaN": 10237
+      },
+      "Rows": "1077 unique values",
+      "SOPClassUID": {
+        "1.2.840.10008.5.1.4.1.1.7": 10237
+      },
+      "SOPInstanceUID": "10237 unique values",
+      "SamplesPerPixel": {
+        "1": 10237
+      },
+      "SecondaryCaptureDeviceManufacturer": {
+        "MathWorks": 10135,
+        "The MathWorks": 102
+      },
+      "SecondaryCaptureDeviceManufacturerModelName": {
+        "MATLAB": 10237
+      },
+      "SeriesDescription": {
+        "cropped images": 3567,
+        "ROI mask images": 3247,
+        "full mammogram images": 2857,
+        "NaN": 566
+      },
+      "SeriesInstanceUID": "6774 unique values",
+      "SeriesNumber": {
+        "1": 10237
+      },
+      "SmallestImagePixelValue": "3025 unique values",
+      "SpecificCharacterSet": {
+        "ISO_IR 100": 10237
+      },
+      "StudyDate": {
+        "20160720.0": 2551,
+        "20170906.0": 1545,
+        "20170830.0": 1544,
+        "20160721.0": 1316,
+        "20160807.0": 1227,
+        "20161004.0": 1115,
+        "NaN": 566,
+        "20170829.0": 370,
+        "20170927.0": 2,
+        "20170921.0": 1
+      },
+      "StudyID": {
+        "DDSM": 10237
+      },
+      "StudyInstanceUID": "6774 unique values",
+      "StudyTime": "6131 unique values"
+    },
+    "sample_records": [
+      {
+        "file_path": "CBIS-DDSM/dicom/1.3.6.1.4.1.9590.100.1.2.129308726812851964007517874181459556304/1-172.dcm",
+        "image_path": "CBIS-DDSM/jpeg/1.3.6.1.4.1.9590.100.1.2.129308726812851964007517874181459556304/1-172.jpg",
+        "AccessionNumber": NaN,
+        "BitsAllocated": 16,
+        "BitsStored": 16,
+        "BodyPartExamined": "BREAST",
+        "Columns": 351,
+        "ContentDate": 20160426,
+        "ContentTime": 131732.685,
+        "ConversionType": "WSD",
+        "HighBit": 15,
+        "InstanceNumber": 1,
+        "LargestImagePixelValue": 65535,
+        "Laterality": "R",
+        "Modality": "MG",
+        "PatientBirthDate": NaN,
+        "PatientID": "Mass-Training_P_01265_RIGHT_MLO_1",
+        "PatientName": "Mass-Training_P_01265_RIGHT_MLO_1",
+        "PatientOrientation": "MLO",
+        "PatientSex": NaN,
+        "PhotometricInterpretation": "MONOCHROME2",
+        "PixelRepresentation": 0,
+        "ReferringPhysicianName": NaN,
+        "Rows": 289,
+        "SOPClassUID": "1.2.840.10008.5.1.4.1.1.7",
+        "SOPInstanceUID": "1.3.6.1.4.1.9590.100.1.2.426380754911844882201419900442081103076",
+        "SamplesPerPixel": 1,
+        "SecondaryCaptureDeviceManufacturer": "MathWorks",
+        "SecondaryCaptureDeviceManufacturerModelName": "MATLAB",
+        "SeriesDescription": "cropped images",
+        "SeriesInstanceUID": "1.3.6.1.4.1.9590.100.1.2.129308726812851964007517874181459556304",
+        "SeriesNumber": 1,
+        "SmallestImagePixelValue": 23078,
+        "SpecificCharacterSet": "ISO_IR 100",
+        "StudyDate": 20160720.0,
+        "StudyID": "DDSM",
+        "StudyInstanceUID": "1.3.6.1.4.1.9590.100.1.2.271867287611061855725036643043149877819",
+        "StudyTime": 214951.0
+      },
+      {
+        "file_path": "CBIS-DDSM/dicom/1.3.6.1.4.1.9590.100.1.2.248386742010678582309005372213277814849/1-249.dcm",
+        "image_path": "CBIS-DDSM/jpeg/1.3.6.1.4.1.9590.100.1.2.248386742010678582309005372213277814849/1-249.jpg",
+        "AccessionNumber": NaN,
+        "BitsAllocated": 16,
+        "BitsStored": 16,
+        "BodyPartExamined": "BREAST",
+        "Columns": 3526,
+        "ContentDate": 20160426,
+        "ContentTime": 143829.101,
+        "ConversionType": "WSD",
+        "HighBit": 15,
+        "InstanceNumber": 1,
+        "LargestImagePixelValue": 65535,
+        "Laterality": "R",
+        "Modality": "MG",
+        "PatientBirthDate": NaN,
+        "PatientID": "Mass-Training_P_01754_RIGHT_CC",
+        "PatientName": "Mass-Training_P_01754_RIGHT_CC",
+        "PatientOrientation": "CC",
+        "PatientSex": NaN,
+        "PhotometricInterpretation": "MONOCHROME2",
+        "PixelRepresentation": 0,
+        "ReferringPhysicianName": NaN,
+        "Rows": 6256,
+        "SOPClassUID": "1.2.840.10008.5.1.4.1.1.7",
+        "SOPInstanceUID": "1.3.6.1.4.1.9590.100.1.2.235715018911442345533339224491594398571",
+        "SamplesPerPixel": 1,
+        "SecondaryCaptureDeviceManufacturer": "MathWorks",
+        "SecondaryCaptureDeviceManufacturerModelName": "MATLAB",
+        "SeriesDescription": "full mammogram images",
+        "SeriesInstanceUID": "1.3.6.1.4.1.9590.100.1.2.248386742010678582309005372213277814849",
+        "SeriesNumber": 1,
+        "SmallestImagePixelValue": 0,
+        "SpecificCharacterSet": "ISO_IR 100",
+        "StudyDate": 20160720.0,
+        "StudyID": "DDSM",
+        "StudyInstanceUID": "1.3.6.1.4.1.9590.100.1.2.161516517311681906612443997862211969669",
+        "StudyTime": 193426.0
+      },
+      {
+        "file_path": "CBIS-DDSM/dicom/1.3.6.1.4.1.9590.100.1.2.267213171011171858918434139331210917771/1-032.dcm",
+        "image_path": "CBIS-DDSM/jpeg/1.3.6.1.4.1.9590.100.1.2.267213171011171858918434139331210917771/1-032.jpg",
+        "AccessionNumber": NaN,
+        "BitsAllocated": 16,
+        "BitsStored": 16,
+        "BodyPartExamined": "BREAST",
+        "Columns": 1546,
+        "ContentDate": 20160503,
+        "ContentTime": 111956.298,
+        "ConversionType": "WSD",
+        "HighBit": 15,
+        "InstanceNumber": 1,
+        "LargestImagePixelValue": 65535,
+        "Laterality": "R",
+        "Modality": "MG",
+        "PatientBirthDate": NaN,
+        "PatientID": "Calc-Training_P_00232_RIGHT_CC",
+        "PatientName": "Calc-Training_P_00232_RIGHT_CC",
+        "PatientOrientation": "CC",
+        "PatientSex": NaN,
+        "PhotometricInterpretation": "MONOCHROME2",
+        "PixelRepresentation": 0,
+        "ReferringPhysicianName": NaN,
+        "Rows": 4126,
+        "SOPClassUID": "1.2.840.10008.5.1.4.1.1.7",
+        "SOPInstanceUID": "1.3.6.1.4.1.9590.100.1.2.212917405611495375422194124032450014293",
+        "SamplesPerPixel": 1,
+        "SecondaryCaptureDeviceManufacturer": "MathWorks",
+        "SecondaryCaptureDeviceManufacturerModelName": "MATLAB",
+        "SeriesDescription": "full mammogram images",
+        "SeriesInstanceUID": "1.3.6.1.4.1.9590.100.1.2.267213171011171858918434139331210917771",
+        "SeriesNumber": 1,
+        "SmallestImagePixelValue": 0,
+        "SpecificCharacterSet": "ISO_IR 100",
+        "StudyDate": 20160807.0,
+        "StudyID": "DDSM",
+        "StudyInstanceUID": "1.3.6.1.4.1.9590.100.1.2.291043622711253836701017460903623585574",
+        "StudyTime": 161814.0
+      }
+    ]
+  },
+  "meta.csv": {
+    "num_rows": 6775,
+    "num_cols": 9,
+    "columns": [
+      "SeriesInstanceUID",
+      "StudyInstanceUID",
+      "Modality",
+      "SeriesDescription",
+      "BodyPartExamined",
+      "SeriesNumber",
+      "Collection",
+      "Visibility",
+      "ImageCount"
+    ],
+    "null_counts": {
+      "SeriesInstanceUID": 0,
+      "StudyInstanceUID": 0,
+      "Modality": 0,
+      "SeriesDescription": 0,
+      "BodyPartExamined": 0,
+      "SeriesNumber": 0,
+      "Collection": 0,
+      "Visibility": 0,
+      "ImageCount": 0
+    },
+    "unique_stats": {
+      "SeriesInstanceUID": "6775 unique values",
+      "StudyInstanceUID": "6775 unique values",
+      "Modality": {
+        "MG": 6775
+      },
+      "SeriesDescription": {
+        "ROI mask images": 3565,
+        "full mammogram images": 3103,
+        "cropped images": 107
+      },
+      "BodyPartExamined": {
+        "BREAST": 6775
+      },
+      "SeriesNumber": {
+        "1": 6775
+      },
+      "Collection": {
+        "CBIS-DDSM": 6775
+      },
+      "Visibility": {
+        "1": 6775
+      },
+      "ImageCount": {
+        "2": 3464,
+        "1": 3311
+      }
+    },
+    "sample_records": [
+      {
+        "SeriesInstanceUID": "1.3.6.1.4.1.9590.100.1.2.117041576511324414842508325652101471266",
+        "StudyInstanceUID": "1.3.6.1.4.1.9590.100.1.2.229361142710768138411679379233064924540",
+        "Modality": "MG",
+        "SeriesDescription": "ROI mask images",
+        "BodyPartExamined": "BREAST",
+        "SeriesNumber": 1,
+        "Collection": "CBIS-DDSM",
+        "Visibility": 1,
+        "ImageCount": 2
+      },
+      {
+        "SeriesInstanceUID": "1.3.6.1.4.1.9590.100.1.2.43873839610761788013224723323225482381",
+        "StudyInstanceUID": "1.3.6.1.4.1.9590.100.1.2.195593486612988388325770883972107282733",
+        "Modality": "MG",
+        "SeriesDescription": "ROI mask images",
+        "BodyPartExamined": "BREAST",
+        "SeriesNumber": 1,
+        "Collection": "CBIS-DDSM",
+        "Visibility": 1,
+        "ImageCount": 2
+      },
+      {
+        "SeriesInstanceUID": "1.3.6.1.4.1.9590.100.1.2.76741674113167646338262765132488965294",
+        "StudyInstanceUID": "1.3.6.1.4.1.9590.100.1.2.257901172612530623323924356380431605062",
+        "Modality": "MG",
+        "SeriesDescription": "ROI mask images",
+        "BodyPartExamined": "BREAST",
+        "SeriesNumber": 1,
+        "Collection": "CBIS-DDSM",
+        "Visibility": 1,
+        "ImageCount": 2
+      }
+    ]
+  }
+}

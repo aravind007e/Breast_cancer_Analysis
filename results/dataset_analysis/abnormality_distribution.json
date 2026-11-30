@@ -1,0 +1,12 @@
+{
+  "mass_cases": 1696,
+  "calcification_cases": 1872,
+  "mass_by_class": {
+    "benign": 912,
+    "malignant": 784
+  },
+  "calc_by_class": {
+    "benign": 1199,
+    "malignant": 673
+  }
+}

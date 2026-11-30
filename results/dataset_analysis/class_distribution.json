@@ -1,0 +1,27 @@
+{
+  "total": {
+    "benign_0": 2111,
+    "malignant_1": 1457,
+    "benign_percentage": "59.16%",
+    "malignant_percentage": "40.84%"
+  },
+  "by_split": {
+    "train": {
+      "benign": 1470,
+      "malignant": 1031
+    },
+    "val": {
+      "benign": 330,
+      "malignant": 211
+    },
+    "test": {
+      "benign": 311,
+      "malignant": 215
+    }
+  },
+  "pathology_breakdown": {
+    "MALIGNANT": 1457,
+    "BENIGN": 1429,
+    "BENIGN_WITHOUT_CALLBACK": 682
+  }
+}

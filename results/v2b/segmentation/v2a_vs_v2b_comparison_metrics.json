@@ -1,0 +1,74 @@
+{
+  "overall_paired_comparison": {
+    "total_cases": 541,
+    "v2a_mean_dice": 0.16377089517480406,
+    "v2b_mean_dice": 0.1915422896674221,
+    "mean_dice_difference": 0.027771,
+    "median_dice_difference": 0.0,
+    "std_dice_difference": 0.177965,
+    "paired_ttest_pvalue": 0.00031479749234905987,
+    "wilcoxon_pvalue": 4.702602207718235e-06,
+    "cases_improved": 125,
+    "cases_worsened": 102,
+    "cases_unchanged": 314
+  },
+  "by_abnormality": {
+    "mass": {
+      "count": 244,
+      "v2a_mean_dice": 0.29864484627995613,
+      "v2b_mean_dice": 0.37002843420845277,
+      "mean_dice_diff": 0.0713835879284967,
+      "v2a_mean_recall": 0.4102469885717682,
+      "v2b_mean_recall": 0.49216600987792825,
+      "improved_count": 99,
+      "worsened_count": 56,
+      "unchanged_count": 89
+    },
+    "calcification": {
+      "count": 297,
+      "v2a_mean_dice": 0.05296535958673303,
+      "v2b_mean_dice": 0.04490720795694568,
+      "mean_dice_diff": -0.00805815162978733,
+      "v2a_mean_recall": 0.07420065261127747,
+      "v2b_mean_recall": 0.06336627014095368,
+      "improved_count": 26,
+      "worsened_count": 46,
+      "unchanged_count": 225
+    }
+  },
+  "by_experimental_roi_area_bin": {
+    "small_lt_500px": {
+      "count": 146,
+      "v2a_mean_dice": 0.04079030503061549,
+      "v2b_mean_dice": 0.07860561266184934,
+      "mean_dice_diff": 0.03781530763123385,
+      "v2a_mean_recall": 0.09427466535508697,
+      "v2b_mean_recall": 0.14178025924587812,
+      "improved_count": 16,
+      "worsened_count": 6,
+      "unchanged_count": 124
+    },
+    "medium_500_2000px": {
+      "count": 235,
+      "v2a_mean_dice": 0.20735124518394454,
+      "v2b_mean_dice": 0.2517171150545661,
+      "mean_dice_diff": 0.04436586987062165,
+      "v2a_mean_recall": 0.3144954495733531,
+      "v2b_mean_recall": 0.3521564819572641,
+      "improved_count": 70,
+      "worsened_count": 46,
+      "unchanged_count": 119
+    },
+    "large_gt_2000px": {
+      "count": 160,
+      "v2a_mean_dice": 0.21198204460545106,
+      "v2b_mean_dice": 0.20621523264763936,
+      "mean_dice_diff": -0.005766811957811691,
+      "v2a_mean_recall": 0.215420795284251,
+      "v2b_mean_recall": 0.2215724845763904,
+      "improved_count": 39,
+      "worsened_count": 50,
+      "unchanged_count": 71
+    }
+  }
+}

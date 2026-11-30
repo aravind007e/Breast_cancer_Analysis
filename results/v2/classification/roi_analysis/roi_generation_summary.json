@@ -1,0 +1,19 @@
+{
+    "timestamp": "2026-09-20 13:09:35",
+    "ukan_checkpoint": "C:\\Users\\sys\\Desktop\\AI_CANCER_DETECTION\\models\\ukan_best.pth",
+    "ukan_md5": "3007cd864bb6d78f93d010b5ddeb8f12",
+    "train": {
+        "total_records": 2501,
+        "successful_machine_rois": 2106,
+        "fallback_rois": 395,
+        "fallback_percentage": 15.793682526989205,
+        "mean_lesion_area_px": 1583.8998100664767
+    },
+    "val": {
+        "total_records": 541,
+        "successful_machine_rois": 443,
+        "fallback_rois": 98,
+        "fallback_percentage": 18.11460258780037,
+        "mean_lesion_area_px": 1524.5620767494356
+    }
+}

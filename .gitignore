@@ -1,0 +1,37 @@
+# Large Model Checkpoints (Exceeds GitHub 100MB limit)
+*.pth
+*.pt
+*.bin
+*.onnx
+*.h5
+*.ckpt
+models/**/*.pth
+models/**/*.pt
+
+# Logs
+*.log
+train.log
+training_execution.log
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini

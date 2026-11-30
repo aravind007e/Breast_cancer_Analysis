@@ -1,0 +1,83 @@
+{
+  "experiment": "V2-B Multi-Scale U-KAN Validation Evaluation",
+  "checkpoint_used": "models/v2b/segmentation/ukan_v2b_best.pth",
+  "best_epoch": 29,
+  "overall_metrics": {
+    "count": 541,
+    "mean_dice": 0.1915422896674221,
+    "std_dice": 0.2960941498729916,
+    "median_dice": 2.247191010730968e-10,
+    "mean_iou": 0.1439098009935372,
+    "mean_precision": 0.5264122201312224,
+    "mean_recall": 0.2567620862145615,
+    "mean_specificity": 0.9964386935049464,
+    "mean_pixel_accuracy": 0.9880057456533087
+  },
+  "dice_distribution": {
+    "dice_lt_0_20": 372,
+    "dice_0_20_to_0_50": 53,
+    "dice_gte_0_50": 116
+  },
+  "by_abnormality": {
+    "mass": {
+      "count": 244,
+      "mean_dice": 0.37002843420845277,
+      "mean_iou": 0.2823627341832669,
+      "mean_precision": 0.5101744771058986,
+      "mean_recall": 0.49216600987792825,
+      "mean_gt_area_px": 1413.532786885246
+    },
+    "calcification": {
+      "count": 297,
+      "mean_dice": 0.04490720795694568,
+      "mean_iou": 0.03016395689153706,
+      "mean_precision": 0.5397523187782896,
+      "mean_recall": 0.06336627014095368,
+      "mean_gt_area_px": 3732.4107744107746
+    }
+  },
+  "by_pathology": {
+    "benign": {
+      "count": 330,
+      "mean_dice": 0.13504166988872823,
+      "mean_iou": 0.1020917303563786,
+      "mean_precision": 0.5168462329125674,
+      "mean_recall": 0.1771356772349468,
+      "mean_gt_area_px": 1346.7030303030303
+    },
+    "malignant": {
+      "count": 211,
+      "mean_dice": 0.2799081878995025,
+      "mean_iou": 0.20931247071042036,
+      "mean_precision": 0.5413732427954694,
+      "mean_recall": 0.38129628035329527,
+      "mean_gt_area_px": 4782.0663507109
+    }
+  },
+  "by_experimental_roi_area_bin": {
+    "Small (<500 px)": {
+      "count": 146,
+      "mean_dice": 0.07860561266184934,
+      "mean_iou": 0.060777744518794176,
+      "mean_precision": 0.5368653504169786,
+      "mean_recall": 0.14178025924587812,
+      "mean_gt_area_px": 240.0205479452055
+    },
+    "Medium (500-2000 px)": {
+      "count": 235,
+      "mean_dice": 0.2517171150545661,
+      "mean_iou": 0.18950469565497946,
+      "mean_precision": 0.4685791654539369,
+      "mean_recall": 0.3521564819572641,
+      "mean_gt_area_px": 1045.0851063829787
+    },
+    "Large (>2000 px)": {
+      "count": 160,
+      "mean_dice": 0.20621523264763936,
+      "mean_iou": 0.15280030099274694,
+      "mean_precision": 0.6018160378027326,
+      "mean_recall": 0.2215724845763904,
+      "mean_gt_area_px": 7329.9375
+    }
+  }
+}

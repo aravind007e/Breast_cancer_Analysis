@@ -1,0 +1,47 @@
+{
+  "total_test_cases": 525,
+  "accuracy": 0.6457142857142857,
+  "macro_f1": 0.624423076923077,
+  "binary_f1": 0.535,
+  "roc_auc": 0.6578544636159039,
+  "pr_auc": 0.5451904160573988,
+  "sensitivity_malignant_recall": 0.49767441860465117,
+  "specificity": 0.7483870967741936,
+  "precision_malignant": 0.5783783783783784,
+  "benign_precision": 0.6823529411764706,
+  "benign_recall": 0.7483870967741936,
+  "benign_f1": 0.713846153846154,
+  "malignant_precision": 0.5783783783783784,
+  "malignant_recall": 0.49767441860465117,
+  "malignant_f1": 0.535,
+  "true_positives": 107,
+  "true_negatives": 232,
+  "false_positives": 78,
+  "false_negatives": 108,
+  "confidence_intervals_95": {
+    "accuracy": [
+      0.6057142857142858,
+      0.6857142857142857
+    ],
+    "macro_f1": [
+      0.5815289574433394,
+      0.6636036141758729
+    ],
+    "roc_auc": [
+      0.6071536459250748,
+      0.7024673996227145
+    ],
+    "pr_auc": [
+      0.4798897748258653,
+      0.6144705708165983
+    ],
+    "malignant_recall": [
+      0.4304918112692533,
+      0.563729269240736
+    ],
+    "specificity": [
+      0.7009887676000633,
+      0.7952276605646912
+    ]
+  }
+}

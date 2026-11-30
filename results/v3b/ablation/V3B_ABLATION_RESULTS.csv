@@ -1,0 +1,7 @@
+Ablation_ID,Configuration,Fusion_Mode,Local_Resolution,Context_Resolution,Best_Epoch,Val_Accuracy_%,Val_Macro_F1_%,Val_ROC_AUC,Val_PR_AUC,Val_Malignant_Recall_%,Val_Specificity_%
+A,Baseline Single ROI (Local Only 224x224),single_roi,224x224,224x224,7,64.14,62.44,0.6751,0.5534,54.98,70.0
+B,Machine-ROI Local Only (224x224),single_roi,224x224,224x224,7,64.14,62.44,0.6751,0.5534,54.98,70.0
+C,Local + Medium Context (MLP Fusion 224x224),mlp,224x224,224x224,5,68.02,66.42,0.7511,0.6352,59.24,73.64
+D,Local + Medium + Large Context (MLP Fusion 224x224),mlp,224x224,224x224,10,67.1,65.91,0.7441,0.6287,62.09,70.3
+E,Cross-Attention Fusion (Local attends to Medium+Large 224x224),cross_attention,224x224,224x224,5,65.8,63.04,0.7133,0.6133,49.29,76.36
+F,Cross-Attention + High-Res Local (384x384 Local + 224x224 Context),cross_attention,384x384,224x224,10,66.73,64.98,0.7001,0.5996,56.87,73.03

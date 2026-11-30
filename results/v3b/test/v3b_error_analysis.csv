@@ -1,0 +1,6 @@
+Error_Taxonomy_Class,Count,Percentage_%
+A. Severe Segmentation Failure,180,34.29
+C. Fallback ROI,145,27.62
+E. Good Segmentation + Correct Classification,83,15.81
+B. Partial Lesion Capture,68,12.95
+D. Good Segmentation but Classifier Failure,49,9.33

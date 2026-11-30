@@ -1,0 +1,75 @@
+{
+  "timestamp": "2026-09-20 17:51:12",
+  "hardware": {
+    "gpu_name": "NVIDIA GeForce RTX 2050",
+    "total_vram_gb": 3.9995,
+    "pytorch_version": "2.6.0+cu124",
+    "cuda_version": "12.4",
+    "cudnn_version": 90100,
+    "device": "cuda"
+  },
+  "benchmarks": {
+    "batch_8": {
+      "batch_size": 8,
+      "status": "PASSED",
+      "forward_time_sec": 6.6007,
+      "backward_time_sec": 8.3898,
+      "optimizer_time_sec": 0.1501,
+      "peak_allocated_vram_gb": 10.3699,
+      "peak_reserved_vram_gb": 10.5664
+    },
+    "batch_4": {
+      "batch_size": 4,
+      "status": "PASSED",
+      "forward_time_sec": 1.0275,
+      "backward_time_sec": 1.7918,
+      "optimizer_time_sec": 0.0264,
+      "peak_allocated_vram_gb": 5.3412,
+      "peak_reserved_vram_gb": 5.4297
+    },
+    "batch_2": {
+      "batch_size": 2,
+      "status": "PASSED",
+      "forward_time_sec": 0.2635,
+      "backward_time_sec": 0.3366,
+      "optimizer_time_sec": 0.0134,
+      "peak_allocated_vram_gb": 2.7686,
+      "peak_reserved_vram_gb": 2.8145
+    }
+  },
+  "smoke_test": {
+    "status": "PASSED",
+    "selected_batch_size": 2,
+    "selected_grad_accum": 4,
+    "input_tensor_shape": [
+      2,
+      1,
+      512,
+      512
+    ],
+    "output_tensor_shape": [
+      2,
+      1,
+      512,
+      512
+    ],
+    "mask_tensor_shape": [
+      2,
+      1,
+      512,
+      512
+    ],
+    "loss_total": 0.87927,
+    "loss_dice": 0.965714,
+    "loss_bce": 0.749603,
+    "loss_finite": true,
+    "gradients_finite": true,
+    "average_gradient_norm": 1590.564538,
+    "optimizer_step_executed": true,
+    "scheduler_step_executed": true,
+    "current_learning_rate": 0.0002995391413931026,
+    "peak_allocated_vram_gb": 2.7666,
+    "peak_reserved_vram_gb": 2.8047,
+    "smoke_test_passed": true
+  }
+}

@@ -1,0 +1,16 @@
+==================================================
+V2-B EXPERIMENTAL ENVIRONMENT SPECIFICATION
+==================================================
+Timestamp: 2026-09-20 17:51:12
+GPU: NVIDIA GeForce RTX 2050
+Total VRAM: 3.9995 GB
+PyTorch Version: 2.6.0+cu124
+CUDA Version: 12.4
+cuDNN Version: 90100
+Selected Batch Size: 2
+Gradient Accumulation: 4
+AMP FP16 Enabled: True
+Optimizer: AdamW (lr=3e-4, weight_decay=1e-4)
+Scheduler: CosineAnnealingLR (T_max=40, eta_min=1e-6)
+Loss: Combined 0.6 Dice + 0.4 BCEWithLogitsLoss
+Seed: 42

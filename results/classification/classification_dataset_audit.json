@@ -1,0 +1,138 @@
+{
+  "audit_timestamp": "2026-09-18",
+  "dataset_name": "CBIS-DDSM",
+  "total_records": 3568,
+  "unique_patients": 1566,
+  "classification_target": {
+    "0": "BENIGN / BENIGN_WITHOUT_CALLBACK",
+    "1": "MALIGNANT"
+  },
+  "target_distribution": {
+    "benign_total": 2111,
+    "benign_percentage": 59.16479820627802,
+    "malignant_total": 1457,
+    "malignant_percentage": 40.83520179372198,
+    "pathology_breakdown": {
+      "MALIGNANT": 1457,
+      "BENIGN": 1429,
+      "BENIGN_WITHOUT_CALLBACK": 682
+    }
+  },
+  "splits": {
+    "train": {
+      "total_records": 2501,
+      "unique_patients": 1096,
+      "benign_count": 1470,
+      "benign_ratio": 0.5877648940423831,
+      "malignant_count": 1031,
+      "malignant_ratio": 0.412235105957617,
+      "pathology_counts": {
+        "MALIGNANT": 1031,
+        "BENIGN": 987,
+        "BENIGN_WITHOUT_CALLBACK": 483
+      },
+      "abnormality_counts": {
+        "CALCIFICATION": 1316,
+        "MASS": 1185
+      }
+    },
+    "val": {
+      "total_records": 541,
+      "unique_patients": 235,
+      "benign_count": 330,
+      "benign_ratio": 0.609981515711645,
+      "malignant_count": 211,
+      "malignant_ratio": 0.3900184842883549,
+      "pathology_counts": {
+        "MALIGNANT": 211,
+        "BENIGN": 209,
+        "BENIGN_WITHOUT_CALLBACK": 121
+      },
+      "abnormality_counts": {
+        "CALCIFICATION": 297,
+        "MASS": 244
+      }
+    },
+    "test": {
+      "total_records": 526,
+      "unique_patients": 235,
+      "benign_count": 311,
+      "benign_ratio": 0.591254752851711,
+      "malignant_count": 215,
+      "malignant_ratio": 0.40874524714828897,
+      "pathology_counts": {
+        "BENIGN": 233,
+        "MALIGNANT": 215,
+        "BENIGN_WITHOUT_CALLBACK": 78
+      },
+      "abnormality_counts": {
+        "MASS": 267,
+        "CALCIFICATION": 259
+      }
+    }
+  },
+  "leakage_prevention_audit": {
+    "patient_level_separation": true,
+    "train_val_patient_overlap": 0,
+    "train_test_patient_overlap": 0,
+    "val_test_patient_overlap": 0,
+    "leakage_detected": false
+  },
+  "data_integrity": {
+    "missing_full_mammograms": 0,
+    "missing_native_crops": 1,
+    "missing_masks": 1,
+    "invalid_labels": 0,
+    "unique_mammograms": 3103,
+    "multi_abnormality_scans": 465,
+    "multi_abnormality_breakdown": {
+      "unique_single_abnormality": 2810,
+      "multi_abnormality_2_lesions": 382,
+      "multi_abnormality_3_lesions": 198,
+      "multi_abnormality_4_lesions": 60,
+      "multi_abnormality_6_lesions": 54,
+      "multi_abnormality_5_lesions": 50,
+      "multi_abnormality_7_lesions": 14
+    }
+  },
+  "vit_model_specification": {
+    "model_name": "vit_base_patch16_224",
+    "pretrained": true,
+    "pretrained_weights": "timm/vit_base_patch16_224.augreg2_in21k_ft_in1k",
+    "input_resolution": [
+      3,
+      224,
+      224
+    ],
+    "num_classes": 2,
+    "total_parameters": 85800194,
+    "trainable_parameters": 85800194,
+    "attention_layers_captured": 12
+  },
+  "proposed_training_configuration": {
+    "loss_function": "CrossEntropyLoss with class weights and label smoothing (0.05)",
+    "class_weights": {
+      "benign_0": 0.8507,
+      "malignant_1": 1.2129
+    },
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "lr_scheduler": "CosineAnnealingLR (T_max=40, eta_min=1e-6)",
+    "batch_size": 16,
+    "max_epochs": 40,
+    "early_stopping_patience": 8,
+    "early_stopping_metric": "val_f1",
+    "seed": 42
+  },
+  "evaluation_metrics": [
+    "accuracy",
+    "precision",
+    "recall_sensitivity",
+    "specificity",
+    "f1_score",
+    "roc_auc",
+    "pr_auc",
+    "confusion_matrix"
+  ]
+}

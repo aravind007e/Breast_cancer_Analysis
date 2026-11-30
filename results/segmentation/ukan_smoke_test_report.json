@@ -1,0 +1,396 @@
+{
+  "stage": "U-KAN Architecture, Pipeline & Smoke Test Verification (Tasks 1-6)",
+  "task1_dataset": {
+    "total_master_records": 3568,
+    "total_segmentation_records": 3566,
+    "train_segmentation_records": 2500,
+    "val_segmentation_records": 541,
+    "test_segmentation_records": 525,
+    "train_patients": 1096,
+    "val_patients": 235,
+    "test_patients": 235,
+    "total_unique_patients": 1566,
+    "total_mass_cases": 1696,
+    "total_calcification_cases": 1870,
+    "train_mass": 1185,
+    "train_calc": 1315,
+    "val_mass": 244,
+    "val_calc": 297,
+    "test_mass": 267,
+    "test_calc": 258,
+    "total_benign_cases": 2110,
+    "total_malignant_cases": 1456,
+    "train_benign": 1470,
+    "train_malignant": 1030,
+    "val_benign": 330,
+    "val_malignant": 211,
+    "test_benign": 310,
+    "test_malignant": 215,
+    "number_of_excluded_records": 2,
+    "excluded_records": [
+      {
+        "index": 344,
+        "case_id": "CALCIFICATION_P_00474_LEFT_MLO_ab1",
+        "patient_id": "P_00474",
+        "abnormality_type": "CALCIFICATION",
+        "pathology": "MALIGNANT",
+        "image_dimensions": [
+          3301,
+          5326
+        ],
+        "mask_dimensions": [
+          1065,
+          1129
+        ],
+        "mask_status": "dimension_mismatch_(5326, 3301)_vs_(1129, 1065)",
+        "exact_reason": "Dimension mismatch where referenced mask file is a local cropped ROI patch (1065x1129) instead of a full mammogram mask matching the 3301x5326 image.",
+        "excluded_from_segmentation": true,
+        "retained_for_classification": true
+      },
+      {
+        "index": 1216,
+        "case_id": "CALCIFICATION_P_01563_RIGHT_MLO_ab2",
+        "patient_id": "P_01563",
+        "abnormality_type": "CALCIFICATION",
+        "pathology": "BENIGN_WITHOUT_CALLBACK",
+        "image_dimensions": [
+          3096,
+          4464
+        ],
+        "mask_dimensions": [
+          0,
+          0
+        ],
+        "mask_status": "missing",
+        "exact_reason": "Missing ROI mask file path in official CBIS-DDSM CSV metadata.",
+        "excluded_from_segmentation": true,
+        "retained_for_classification": true
+      }
+    ]
+  },
+  "task2_pipeline": {
+    "samples_verified": [
+      {
+        "category": "malignant_mass",
+        "case_id": "MASS_P_00001_LEFT_CC_ab1",
+        "abnormality_type": "MASS",
+        "pathology": "MALIGNANT",
+        "raw_dimensions": [
+          3024,
+          4808
+        ],
+        "mask_dimensions": [
+          3024,
+          4808
+        ],
+        "processed_dimensions": [
+          512,
+          512
+        ],
+        "lesion_pixels_at_512": 2176,
+        "spatial_registration_verified": true
+      },
+      {
+        "category": "benign_mass",
+        "case_id": "MASS_P_00004_LEFT_CC_ab1",
+        "abnormality_type": "MASS",
+        "pathology": "BENIGN",
+        "raw_dimensions": [
+          2986,
+          5491
+        ],
+        "mask_dimensions": [
+          2986,
+          5491
+        ],
+        "processed_dimensions": [
+          512,
+          512
+        ],
+        "lesion_pixels_at_512": 1813,
+        "spatial_registration_verified": true
+      },
+      {
+        "category": "malignant_calc",
+        "case_id": "CALCIFICATION_P_00005_RIGHT_CC_ab1",
+        "abnormality_type": "CALCIFICATION",
+        "pathology": "MALIGNANT",
+        "raw_dimensions": [
+          2761,
+          5056
+        ],
+        "mask_dimensions": [
+          2761,
+          5056
+        ],
+        "processed_dimensions": [
+          512,
+          512
+        ],
+        "lesion_pixels_at_512": 5313,
+        "spatial_registration_verified": true
+      },
+      {
+        "category": "benign_calc",
+        "case_id": "CALCIFICATION_P_00007_LEFT_CC_ab1",
+        "abnormality_type": "CALCIFICATION",
+        "pathology": "BENIGN",
+        "raw_dimensions": [
+          2986,
+          5356
+        ],
+        "mask_dimensions": [
+          2986,
+          5356
+        ],
+        "processed_dimensions": [
+          512,
+          512
+        ],
+        "lesion_pixels_at_512": 4251,
+        "spatial_registration_verified": true
+      }
+    ],
+    "figure_path": "C:\\Users\\sys\\OneDrive\\Desktop\\AI_CANCER_DETECTION\\results\\segmentation\\pipeline_image_mask_alignment.png"
+  },
+  "task3_architecture": {
+    "architecture_name": "U-KAN (U-shaped Kolmogorov-Arnold Network)",
+    "is_genuine_ukan": true,
+    "encoder_stages": [
+      "DoubleConv(1 -> 32) (Conv3x3 + BatchNorm2d + SiLU)",
+      "Down1: MaxPool(2) + DoubleConv(32 -> 64)",
+      "Down2: MaxPool(2) + DoubleConv(64 -> 128)",
+      "Down3: MaxPool(2) + DoubleConv(128 -> 256)",
+      "Down4: MaxPool(2) + DoubleConv(256 -> 512)"
+    ],
+    "kan_bottleneck": {
+      "description": "2x KANLinear layers with LayerNorm and tokenized residual skip connections",
+      "channels": 512,
+      "grid_size": 5,
+      "spline_order": 3,
+      "spline_formulation": "phi(x) = w_b * SiLU(x) + sum_k(c_k * B_k(x))",
+      "basis_recursion": "Cox-de Boor uniform B-spline recursion"
+    },
+    "decoder_stages": [
+      "Up1: Bilinear Upsample(2) + Cat(512 + 256 = 768) + DoubleConv(768 -> 256)",
+      "Up2: Bilinear Upsample(2) + Cat(256 + 128 = 384) + DoubleConv(384 -> 128)",
+      "Up3: Bilinear Upsample(2) + Cat(128 + 64 = 192) + DoubleConv(192 -> 64)",
+      "Up4: Bilinear Upsample(2) + Cat(64 + 32 = 96) + DoubleConv(96 -> 32)"
+    ],
+    "segmentation_head": "Conv2d(32 -> 1, kernel_size=1) (Logits output)",
+    "skip_connections": "4 spatial skip connections between corresponding Encoder and Decoder stages with dimension padding alignment",
+    "activations": "SiLU (Swish) in convolutional and KAN base weights",
+    "normalizations": "BatchNorm2d in convolutions, LayerNorm in KAN Bottleneck tokens",
+    "parameters_init_features_32": 12568641,
+    "parameters_init_features_16": 3143969,
+    "input_tensor_shape": [
+      2,
+      1,
+      512,
+      512
+    ],
+    "output_tensor_shape": [
+      2,
+      1,
+      512,
+      512
+    ]
+  },
+  "task4_configuration": {
+    "input_resolution": [
+      512,
+      512
+    ],
+    "input_channels": 1,
+    "output_classes": 1,
+    "task": "binary lesion segmentation",
+    "init_features": 32,
+    "kan_grid_size": 5,
+    "kan_spline_order": 3,
+    "loss_type": "Combined Dice + BCE Loss",
+    "dice_weight": 0.6,
+    "bce_weight": 0.4,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "batch_size": 8,
+    "epochs": 50,
+    "scheduler": "CosineAnnealingLR (eta_min=1e-6)",
+    "early_stopping_patience": 10,
+    "mixed_precision": true,
+    "device": "cpu"
+  },
+  "task5_metrics": {
+    "perfect_match": {
+      "dice": 1.0,
+      "iou": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "pixel_accuracy": 1.0
+    },
+    "partial_match": {
+      "dice": 0.800000000001,
+      "iou": 0.6666666666694444,
+      "precision": 0.8000000000019999,
+      "recall": 0.8000000000019999,
+      "sensitivity": 0.8000000000019999,
+      "specificity": 0.9920680246208547,
+      "pixel_accuracy": 0.9847412109375058
+    },
+    "disjoint_match": {
+      "dice": 4.999999999974999e-12,
+      "iou": 4.999999999974999e-12,
+      "precision": 9.9999999999e-12,
+      "recall": 9.9999999999e-12,
+      "sensitivity": 9.9999999999e-12,
+      "specificity": 0.9603401231042736,
+      "pixel_accuracy": 0.9237060546875291
+    },
+    "metrics_supported": [
+      "Dice Coefficient (F1-score)",
+      "Intersection over Union (IoU / Jaccard)",
+      "Precision (PPV)",
+      "Recall (Sensitivity / TPR)",
+      "Specificity (TNR)",
+      "Pixel Accuracy"
+    ]
+  },
+  "task6_smoke_test": {
+    "status": "PASSED",
+    "mean_train_loss": 0.8844968676567078,
+    "mean_val_loss": 0.8688472509384155,
+    "mean_val_dice": 0.06877527311871708,
+    "mean_val_iou": 0.03699032465621454,
+    "details": {
+      "train_batches_run": 5,
+      "val_batches_run": 3,
+      "train_loss_per_batch": [
+        0.8982939720153809,
+        0.8892215490341187,
+        0.8834285736083984,
+        0.8799580931663513,
+        0.8715821504592896
+      ],
+      "val_loss_per_batch": [
+        0.8959176540374756,
+        0.8996942043304443,
+        0.8109298944473267
+      ],
+      "input_tensor_shapes": [
+        [
+          8,
+          1,
+          512,
+          512
+        ],
+        [
+          8,
+          1,
+          512,
+          512
+        ],
+        [
+          8,
+          1,
+          512,
+          512
+        ],
+        [
+          8,
+          1,
+          512,
+          512
+        ],
+        [
+          8,
+          1,
+          512,
+          512
+        ]
+      ],
+      "output_tensor_shapes": [
+        [
+          8,
+          1,
+          512,
+          512
+        ],
+        [
+          8,
+          1,
+          512,
+          512
+        ],
+        [
+          8,
+          1,
+          512,
+          512
+        ],
+        [
+          8,
+          1,
+          512,
+          512
+        ],
+        [
+          8,
+          1,
+          512,
+          512
+        ]
+      ],
+      "mask_tensor_shapes": [
+        [
+          8,
+          1,
+          512,
+          512
+        ],
+        [
+          8,
+          1,
+          512,
+          512
+        ],
+        [
+          8,
+          1,
+          512,
+          512
+        ],
+        [
+          8,
+          1,
+          512,
+          512
+        ],
+        [
+          8,
+          1,
+          512,
+          512
+        ]
+      ],
+      "nan_detected": false,
+      "inf_detected": false,
+      "backprop_success": true,
+      "optimizer_step_success": true,
+      "scheduler_step_success": true,
+      "val_dice_scores": [
+        0.022698194346145922,
+        0.01662059292792463,
+        0.1670070320820807
+      ],
+      "val_iou_scores": [
+        0.011479377746629167,
+        0.008379936218309002,
+        0.09111166000370545
+      ],
+      "checkpoint_saved": true,
+      "checkpoint_path": "models/ukan_smoke_checkpoint.pth"
+    }
+  }
+}

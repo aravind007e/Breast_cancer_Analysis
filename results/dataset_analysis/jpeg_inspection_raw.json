@@ -1,0 +1,40 @@
+{
+  "total_jpegs": 10237,
+  "num_image_folders": 6774,
+  "dimension_summary": {
+    "min_width": 97,
+    "max_width": 4176,
+    "min_height": 89,
+    "max_height": 6871,
+    "sampled_modes": [
+      "L"
+    ],
+    "sampled_channels": [
+      2
+    ],
+    "sample_pixel_uniques_distribution": [
+      256,
+      16,
+      253,
+      256,
+      15,
+      255,
+      17,
+      256,
+      17,
+      237
+    ]
+  },
+  "sample_file_paths": [
+    "C:\\Users\\sys\\OneDrive\\Desktop\\Capstone\\datasets\\jpeg\\1.3.6.1.4.1.9590.100.1.2.100018879311824535125115145152454291132\\1-263.jpg",
+    "C:\\Users\\sys\\OneDrive\\Desktop\\Capstone\\datasets\\jpeg\\1.3.6.1.4.1.9590.100.1.2.100018879311824535125115145152454291132\\2-241.jpg",
+    "C:\\Users\\sys\\OneDrive\\Desktop\\Capstone\\datasets\\jpeg\\1.3.6.1.4.1.9590.100.1.2.100131208110604806117271735422083351547\\1-126.jpg",
+    "C:\\Users\\sys\\OneDrive\\Desktop\\Capstone\\datasets\\jpeg\\1.3.6.1.4.1.9590.100.1.2.100522099512256189513864912954167862869\\1-231.jpg",
+    "C:\\Users\\sys\\OneDrive\\Desktop\\Capstone\\datasets\\jpeg\\1.3.6.1.4.1.9590.100.1.2.100522676511025180541602449080267145647\\1-111.jpg",
+    "C:\\Users\\sys\\OneDrive\\Desktop\\Capstone\\datasets\\jpeg\\1.3.6.1.4.1.9590.100.1.2.10055294210766234140934516480682841962\\1-031.jpg",
+    "C:\\Users\\sys\\OneDrive\\Desktop\\Capstone\\datasets\\jpeg\\1.3.6.1.4.1.9590.100.1.2.10055294210766234140934516480682841962\\2-011.jpg",
+    "C:\\Users\\sys\\OneDrive\\Desktop\\Capstone\\datasets\\jpeg\\1.3.6.1.4.1.9590.100.1.2.100579676611077714807988832023693299884\\1-108.jpg",
+    "C:\\Users\\sys\\OneDrive\\Desktop\\Capstone\\datasets\\jpeg\\1.3.6.1.4.1.9590.100.1.2.100631678311747240317898717702514834166\\1-031.jpg",
+    "C:\\Users\\sys\\OneDrive\\Desktop\\Capstone\\datasets\\jpeg\\1.3.6.1.4.1.9590.100.1.2.100632214012866120117337678502539182046\\1-075.jpg"
+  ]
+}

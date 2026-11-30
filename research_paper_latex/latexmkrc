@@ -1,0 +1,4 @@
+# latexmk configuration for IEEE/Springer research paper compilation
+$pdf_mode = 1; # 1 = generate pdf via pdflatex
+$bibtex_use = 2; # run bibtex when needed
+$pdflatex = 'pdflatex -interaction=nonstopmode -synctex=1 %O %S';

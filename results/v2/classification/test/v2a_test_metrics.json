@@ -1,0 +1,215 @@
+{
+    "timestamp": "2026-09-20 17:10:37",
+    "experiment": "V2-A Machine-ROI-Aware End-to-End Test Evaluation",
+    "cohort": {
+        "total_scans": 525,
+        "unique_patients": 235,
+        "n_benign": 310,
+        "n_malignant": 215,
+        "n_mass": 267,
+        "n_calcification": 258
+    },
+    "models": {
+        "ukan_segmentation": {
+            "checkpoint": "C:\\Users\\sys\\Desktop\\AI_CANCER_DETECTION\\models\\ukan_best.pth",
+            "md5": "3007cd864bb6d78f93d010b5ddeb8f12"
+        },
+        "vit_classifier": {
+            "checkpoint": "C:\\Users\\sys\\Desktop\\AI_CANCER_DETECTION\\models\\v2\\vit_v2a_best.pth",
+            "md5": "cc332cf9a6f4ed70634fe6bf59677930",
+            "selected_best_epoch": 12,
+            "validation_macro_f1": 0.5748058725517935
+        }
+    },
+    "classification_metrics": {
+        "group_name": "All 525 Test Scans",
+        "n_samples": 525,
+        "n_benign": 310,
+        "n_malignant": 215,
+        "accuracy": 0.5676190476190476,
+        "precision": 0.4774436090225564,
+        "recall": 0.5906976744186047,
+        "specificity": 0.5516129032258065,
+        "binary_f1": 0.5280665280665281,
+        "macro_f1": 0.5645605048065505,
+        "roc_auc": 0.6222655663915979,
+        "pr_auc": 0.562683290998078,
+        "confusion_matrix": {
+            "tn": 171,
+            "fp": 139,
+            "fn": 88,
+            "tp": 127
+        },
+        "per_class": {
+            "benign": {
+                "support": 310,
+                "precision": 0.6602316602316602,
+                "recall": 0.5516129032258065,
+                "f1_score": 0.601054481546573
+            },
+            "malignant": {
+                "support": 215,
+                "precision": 0.4774436090225564,
+                "recall": 0.5906976744186047,
+                "f1_score": 0.5280665280665281
+            }
+        }
+    },
+    "subgroup_metrics": {
+        "mass": {
+            "group_name": "Mass Cases",
+            "n_samples": 267,
+            "n_benign": 138,
+            "n_malignant": 129,
+            "accuracy": 0.5280898876404494,
+            "precision": 0.5096774193548387,
+            "recall": 0.6124031007751938,
+            "specificity": 0.4492753623188406,
+            "binary_f1": 0.5563380281690141,
+            "macro_f1": 0.526169014084507,
+            "roc_auc": 0.6057746320638131,
+            "pr_auc": 0.6076920539610706,
+            "confusion_matrix": {
+                "tn": 62,
+                "fp": 76,
+                "fn": 50,
+                "tp": 79
+            },
+            "per_class": {
+                "benign": {
+                    "support": 138,
+                    "precision": 0.5535714285714286,
+                    "recall": 0.4492753623188406,
+                    "f1_score": 0.496
+                },
+                "malignant": {
+                    "support": 129,
+                    "precision": 0.5096774193548387,
+                    "recall": 0.6124031007751938,
+                    "f1_score": 0.5563380281690141
+                }
+            }
+        },
+        "calcification": {
+            "group_name": "Calcification Cases",
+            "n_samples": 258,
+            "n_benign": 172,
+            "n_malignant": 86,
+            "accuracy": 0.6085271317829457,
+            "precision": 0.43243243243243246,
+            "recall": 0.5581395348837209,
+            "specificity": 0.6337209302325582,
+            "binary_f1": 0.4873096446700508,
+            "macro_f1": 0.5853476123036774,
+            "roc_auc": 0.6085722011898322,
+            "pr_auc": 0.4980257020781692,
+            "confusion_matrix": {
+                "tn": 109,
+                "fp": 63,
+                "fn": 38,
+                "tp": 48
+            },
+            "per_class": {
+                "benign": {
+                    "support": 172,
+                    "precision": 0.7414965986394558,
+                    "recall": 0.6337209302325582,
+                    "f1_score": 0.6833855799373041
+                },
+                "malignant": {
+                    "support": 86,
+                    "precision": 0.43243243243243246,
+                    "recall": 0.5581395348837209,
+                    "f1_score": 0.4873096446700508
+                }
+            }
+        },
+        "successful_machine_rois": {
+            "group_name": "Successful Machine ROIs",
+            "n_samples": 453,
+            "n_benign": 264,
+            "n_malignant": 189,
+            "accuracy": 0.5739514348785872,
+            "precision": 0.49145299145299143,
+            "recall": 0.6084656084656085,
+            "specificity": 0.5492424242424242,
+            "binary_f1": 0.5437352245862884,
+            "macro_f1": 0.5720746516306183,
+            "roc_auc": 0.6325757575757576,
+            "pr_auc": 0.5802226931424517,
+            "confusion_matrix": {
+                "tn": 145,
+                "fp": 119,
+                "fn": 74,
+                "tp": 115
+            },
+            "per_class": {
+                "benign": {
+                    "support": 264,
+                    "precision": 0.6621004566210046,
+                    "recall": 0.5492424242424242,
+                    "f1_score": 0.6004140786749482
+                },
+                "malignant": {
+                    "support": 189,
+                    "precision": 0.49145299145299143,
+                    "recall": 0.6084656084656085,
+                    "f1_score": 0.5437352245862884
+                }
+            }
+        },
+        "fallback_center_crops": {
+            "group_name": "Fallback Center Crops",
+            "n_samples": 72,
+            "n_benign": 46,
+            "n_malignant": 26,
+            "accuracy": 0.5277777777777778,
+            "precision": 0.375,
+            "recall": 0.46153846153846156,
+            "specificity": 0.5652173913043478,
+            "binary_f1": 0.41379310344827586,
+            "macro_f1": 0.5092221331194867,
+            "roc_auc": 0.5493311036789297,
+            "pr_auc": 0.4420116058089366,
+            "confusion_matrix": {
+                "tn": 26,
+                "fp": 20,
+                "fn": 14,
+                "tp": 12
+            },
+            "per_class": {
+                "benign": {
+                    "support": 46,
+                    "precision": 0.65,
+                    "recall": 0.5652173913043478,
+                    "f1_score": 0.6046511627906976
+                },
+                "malignant": {
+                    "support": 26,
+                    "precision": 0.375,
+                    "recall": 0.46153846153846156,
+                    "f1_score": 0.41379310344827586
+                }
+            }
+        }
+    },
+    "segmentation_metrics": {
+        "mean_dice": 0.1845409925990215,
+        "std_dice": 0.26316985850870694,
+        "median_dice": 2.849002848191167e-10,
+        "mean_iou": 0.13092187025356541,
+        "std_iou": 0.20416468822226969,
+        "median_iou": 2.849002848191167e-10,
+        "mean_precision": 0.322588233897567,
+        "mean_recall": 0.2668339205499897,
+        "mean_specificity": 0.994068028815651,
+        "mean_pixel_accuracy": 0.9869195048014371,
+        "successful_rois": 453,
+        "fallback_rois": 72,
+        "fallback_percentage": 13.714285714285715,
+        "mean_lesion_area_px": 1665.7549668874171,
+        "median_lesion_area_px": 1372.0,
+        "min_lesion_area_px": 55.0,
+        "max_lesion_area_px": 8746.0
+    }
+}

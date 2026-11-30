@@ -1,0 +1,34 @@
+{
+    "timestamp": "2026-09-20 17:02:44",
+    "experiment": "V2-A Machine-ROI-Aware Vision Transformer Training (CUDA)",
+    "device": "cuda",
+    "gpu_name": "NVIDIA GeForce RTX 2050",
+    "batch_size": 16,
+    "precision": "AMP FP16",
+    "best_epoch": 12,
+    "current_completed_epoch": 20,
+    "total_completed_epochs": 20,
+    "early_stopping_triggered": true,
+    "best_validation_metrics": {
+        "accuracy": 0.5841035120147874,
+        "precision": 0.472,
+        "recall": 0.5592417061611374,
+        "specificity": 0.6,
+        "binary_f1": 0.5119305856832972,
+        "macro_f1": 0.5748058725517935,
+        "roc_auc": 0.624579922447221,
+        "pr_auc": 0.5126736711072066,
+        "confusion_matrix": {
+            "tn": 198,
+            "fp": 132,
+            "fn": 93,
+            "tp": 118
+        }
+    },
+    "final_train_loss": 0.6341718725717751,
+    "final_val_loss": 0.7220929256256889,
+    "checkpoints": {
+        "best": "C:\\Users\\sys\\Desktop\\AI_CANCER_DETECTION\\models\\v2\\vit_v2a_best.pth",
+        "latest": "C:\\Users\\sys\\Desktop\\AI_CANCER_DETECTION\\models\\v2\\vit_v2a_latest.pth"
+    }
+}

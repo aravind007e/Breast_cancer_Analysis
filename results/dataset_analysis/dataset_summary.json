@@ -1,0 +1,30 @@
+{
+  "dataset_name": "CBIS-DDSM",
+  "dataset_root": "C:\\Users\\sys\\OneDrive\\Desktop\\Capstone\\datasets",
+  "total_case_records": 3568,
+  "total_unique_patients": 1566,
+  "unique_patients_train": 1096,
+  "unique_patients_val": 235,
+  "unique_patients_test": 235,
+  "patient_split_percentages": {
+    "train": "69.99%",
+    "val": "15.01%",
+    "test": "15.01%"
+  },
+  "image_record_counts_by_split": {
+    "train": 2501,
+    "val": 541,
+    "test": 526
+  },
+  "total_jpegs_on_disk": 10237,
+  "image_file_verification": {
+    "full_mammograms_verified_on_disk": 3568,
+    "masks_verified_on_disk": 3567,
+    "crops_verified_on_disk": 3567
+  },
+  "missing_files": {
+    "full_image_missing": 0,
+    "mask_missing": 1,
+    "crop_missing": 1
+  }
+}
